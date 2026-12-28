@@ -1,0 +1,5 @@
+# The camera interrupt path keeps running while the flash cache is off (NVS writes).
+[mapping:nf_cam]
+archive: libnf_cam.a
+entries:
+    * (default)

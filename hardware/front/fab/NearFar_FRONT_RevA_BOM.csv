@@ -1,0 +1,13 @@
+Item #,*Designator,*Qty,Manufacturer,*Mfg Part #,Description / Value,*Package/Footprint,Type,Your Instructions / Notes
+1,J1,1,Hirose,DF40C-50DP-0.4V(51),"Board-to-board header 50 way, 0.4 mm, stack 1.5 mm",SMD 11.5x3.4,SMD,"Exact part, mates DF40C-50DS-0.4V(51) on CORE"
+2,"J2, J3",2,Molex,505550-2420,"SlimStack receptacle 24 way, 0.4 mm, mates 503776-2410 on the HM01B0 module",SMD 7.1x2.8,SMD,Rear face. Mates 503776-2410 on the camera module
+3,U1,1,STMicroelectronics,VL53L5CXV0GC/1,Depth sensor 8 x 8 zones,LGA-16 6.4x3.0x1.5,SMD,Keep the film on until the front is closed. Moisture level 3. No washing
+4,"U2, U3",2,Texas Instruments,DRV5032FADMRR,"Hall switch, omnipolar, 20 Hz, push-pull",X2SON-4 1.1x1.4,SMD,
+5,"D1, D2, D3, D4",4,Vishay,VSMY1850X01,"IR LED 850 nm, +-60 deg",0805,SMD,Rear face. The line on the legend is the cathode
+6,F1,1,Bel Fuse,0ZCJ0050FF2G,"Resettable fuse, 0.5 A hold, 1 A trip, 8 V",1206,SMD,
+7,"R1, R2, R3, R4",4,Yageo,RC0402FR-07220RL,"Resistor 220 ohm 1 %, LED current",0402,SMD,"Safety part: 220 ohm or more, never less"
+8,"R5, R6, R7, R8",4,Yageo,RC0201FR-0747KL,Resistor 47 k 1 %,0201,SMD,
+9,"C1, C5",2,Murata,GRM155R60J106ME15D,Ceramic 10 uF 6.3 V X5R,0402,SMD,
+10,"C3, C7, C11",3,Murata,GRM155R61A475MEAAD,Ceramic 4.7 uF 10 V X5R,0402,SMD,
+11,"C16, C18",2,Murata,GRM033R60J105MEA2D,Ceramic 1 uF 6.3 V X5R,0201,SMD,
+12,"C2, C4, C6, C8, C9, C10, C12, C13, C14, C15, C17, C19, C20, C21, C22, C23, C24, C25",18,Murata,GRM033R61A104KE15D,Ceramic 100 nF 10 V X5R,0201,SMD,

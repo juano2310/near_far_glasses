@@ -1,0 +1,51 @@
+NEAR FAR firmware, size report (release build, -O2)
+
+app image            924,528 bytes   29 % of a 3 MB slot. Two slots, 8 MB flash
+  bootloader.bin                        18,992
+  near_far_v0.1.0_app.bin              924,528
+  near_far_v0.1.0_merged.bin         1,055,600
+  ota_data_initial.bin                   8,192
+  partition-table.bin                    3,072
+
+internal SRAM, static
+  code in RAM (.text)             72,231
+  initialised data (.data)        19,520
+  zeroed data (.bss)              19,928
+  left for the heap              229,054   plus about 53 kB of start-up memory
+
+internal SRAM, taken at run time
+  eye pictures, 2 x 320 x 240      153,600
+  DMA ring, 6 chunks of 4 rows      15,552
+  trackers                          37,280
+  task stacks                       about 41 kB, plus the radio
+  Bluetooth controller and host     NOT MEASURED: QEMU has no radio. It starts first and takes what it needs. The camera
+                                    driver keeps 100 kB free for what starts later, and otherwise puts an eye picture
+                                    into PSRAM. `tasks` says where they are
+PSRAM, 2 MB: link queues, reply buffer, sent pictures: about 60 kB used
+
+free at run time, release image, no BLE in the emulator: 57,031 internal (lowest 46 kB), 2,050,012 PSRAM, largest internal block 31,744
+free at run time, emulator build: 51,215 internal (lowest 35 kB), 1,572,068 PSRAM, largest internal block 31,744
+
+our components and the largest others
+
+            Archive File DRAM .data & 0.bss .rtc_noinit .rtc.text IRAM0 .text & 0.vectors ram_st_total Flash .text & .rodata & .appdesc flash_total
+             libnf_tof.a          0     488           0         0          50           0          538        8203     87912          0       96165
+            libnf_core.a          0    1760           0         0         335           0         2095       50679       281          0       51295
+               libmain.a        236    2995          16         0          23           0         3270       39179      2647          0       42101
+             libnf_cam.a          8     480           0         0         182           0          670       11258       270          0       11718
+            libnf_link.a         48     708           0         0           0           0          756        6193       241          0        6482
+           libnf_motor.a          0     592           0         0         566           0         1158        3826       150          0        4542
+              libnf_ir.a          8      60           0         0         112           0          180        1502         0          0        1622
+  ...
+     libbtdm_app_flash.a        503     657           0         0           0           0         1160      111359      8935          0      120797
+          libesp_timer.a         32      36           0         0        1065           0         1133        1467     83637          0       86201
+                 libbt.a        418    6218           0         0         940           0         7576       71927      3665          0       76950
+                  libc.a        264     320           0         0           0           0          584       60931      3781          0       64976
+         libmbedcrypto.a        116     228           0         0          80           0          424       42328      5013          0       47537
+     libesp_hw_support.a        538     214           0        32       12978           0        13762       25119      1686          0       40353
+                libphy.a       3263      86           0         0        5041           0         8390       26530         0          0       34834
+           libfreertos.a       4220     769           0         0        6824           0        11813       12546      1630          0       25220
+                libhal.a       3119       4           0         0        8414           0        11537       10148       146          0       21827
+         libesp_system.a        520     318           0         0        5298           0         6136        9566       750          0       16134
+          libspi_flash.a       2148      24           0         0       10951           0        13123        1180       445          0       14724
+          libnvs_flash.a          0      28           0         0           0           0           28       14012       136          0       14148

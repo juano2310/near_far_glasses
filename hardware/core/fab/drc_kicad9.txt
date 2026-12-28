@@ -1,0 +1,17 @@
+** Drc report for core.kicad_pcb **
+** Created on 2026-12-27T07:36:40-0500 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 2 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ.
+    Local override; warning
+    @(123.1500 mm, 101.5000 mm): Footprint C9
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ.
+    Local override; warning
+    @(123.9200 mm, 103.5000 mm): Footprint C10
+
+** End of Report **

@@ -1,0 +1,2 @@
+48a2bced46e24d668712d702c6985274e1de1d75d9cab7d3641d1a5d25124427  near_far_revb_v0.1.0_app.bin
+55d8d5cddd09e2b70a68acf93f764ef366e4a3c0227471ff7af07528ac37889a  near_far_revb_v0.1.0_merged.bin

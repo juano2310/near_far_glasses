@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.kicad_prl
+firmware/build*/
+sdkconfig
+*.o
+fp-info-cache
+sim/analysis/fonts/
+*.local.md
+hardware/cad/revb/out/mesh.json
+hardware/cad/revb/out/bust.json
+_site/

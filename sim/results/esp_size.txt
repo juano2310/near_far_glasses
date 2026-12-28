@@ -1,0 +1,19 @@
+   text	   data	    bss	    dec	    hex	filename
+  15894	      0	   1248	  17142	   42f6	./build/esp/nf_calib.o
+  24933	      4	    512	  25449	   6369	./build/esp/nf_eye.o
+   1341	      0	      0	   1341	    53d	./build/esp/nf_focus.o
+   6325	      0	      0	   6325	   18b5	./build/esp/nf_fusion.o
+   2976	      0	      0	   2976	    ba0	./build/esp/nf_gaze.o
+   3564	      0	      0	   3564	    dec	./build/esp/nf_motion.o
+    666	      0	      0	    666	    29a	./build/esp/nf_proto.o
+  55699	      4	   1760	  57463	   e077	(TOTALS)
+
+largest stack frames, bytes:
+  2000 ./../firmware/components/nf_core/src/nf_eye.cpp:75:6:bool nf::fitEllipse(const float*, const float*, int, Ellipse&, uint64_t&, const float*, float, float, uint64_t)
+  1616 ./../firmware/components/nf_core/src/nf_calib.cpp:211:6:bool nf::solveGaze(const CalPoint*, int, float, float, GazeCal&)
+  1536 ./../firmware/components/nf_core/src/nf_eye.cpp:270:6:bool nf::EyeTracker::refine(const uint8_t*, const Cand&, nf::EyeObs&) const
+  1152 ./../firmware/components/nf_core/src/nf_eye.cpp:320:6:bool nf::EyeTracker::polish(const uint8_t*, nf::Ellipse, float, float, bool, nf::EyeObs&) const
+  672 ./../firmware/components/nf_core/src/nf_eye.cpp:209:6:bool nf::EyeTracker::shrink(const uint8_t*, int&, int&)
+  672 ./../firmware/components/nf_core/src/nf_calib.cpp:111:8:nf::EyeFix nf::solveEye(const GazeCal&, bool, const EyeSample&, SlipState&)
+  576 ./../firmware/components/nf_core/src/nf_fusion.cpp:16:5:int nf::Fusion::candidates(const nf::TofFrame&, const nf::GazeState&, Cand*, int) const
+  416 ./../firmware/components/nf_core/src/nf_eye.cpp:154:6:bool nf::EyeTracker::process(const uint8_t*, nf::EyeObs&)

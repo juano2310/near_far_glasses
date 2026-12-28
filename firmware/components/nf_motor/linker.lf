@@ -1,0 +1,5 @@
+# Axis::tick() runs in the step timer interrupt, which must keep stepping while a settings write has the flash cache off.
+[mapping:nf_motion_iram]
+archive: libnf_core.a
+entries:
+    nf_motion:_ZN2nf4Axis4tickEv (noflash)

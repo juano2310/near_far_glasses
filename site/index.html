@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Near Far. Glasses that focus where you look.</title>
+<meta name="claude:search" content="The website of Near Far, a prototype of glasses that switch a near lens on when the wearer looks at something close, by Risso Design. A dark page with a 3D line drawing of the frame that can be turned and taken apart, a distance slider that switches the lens, pictures of the frame and the flex board, simulated results, what is not solved yet, and files to print and order.">
+<meta name="description" content="A prototype of glasses that know what you are looking at. Look at something near and a liquid crystal lens switches on. Open CAD, boards and firmware.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a09">
+<link rel="canonical" href="%SITE_URL%">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Near Far">
+<meta property="og:title" content="Near Far. Glasses that focus where you look.">
+<meta property="og:description" content="Look at something near and a liquid crystal lens switches on. A prototype by Risso Design.">
+<meta property="og:url" content="%SITE_URL%">
+<meta property="og:image" content="%SITE_URL%img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Black glasses with a flat top and angular lenses on a dark table.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="rd.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="rd">
+<nav class="rd-sitenav"><a class="nav-name" href="#top">Near Far</a><ul class="rd-sitenav__links"><li><a href="#how">How it works</a></li><li><a href="#frame">Frame</a></li><li><a href="#boards">Boards</a></li><li><a href="#results">Results</a></li><li><a href="#files">Files</a></li></ul><a class="rd-action rd-sitenav__end" href="%REPO%">GitHub</a></nav>
+
+<header class="hero" id="top">
+<span class="rd-status">Prototype, not built yet</span>
+<h1 class="rd-display rd-display--hero">Glasses that focus where you look.</h1>
+<p class="rd-lead">Two small cameras watch your eyes. When you look at something near, a liquid crystal lens switches on. When you look up, it switches off again.</p>
+</header>
+
+<section class="view" id="view" aria-label="3D line drawing of the glasses">
+<canvas id="gl" tabindex="0" aria-label="Line drawing of the glasses. Drag or use the arrow keys to turn it."></canvas>
+<span class="rd-label tag" id="wait">Loading the drawing</span><span class="rd-label cap">Drag to turn</span>
+<div class="ctl">
+<label><span class="row"><span class="rd-label">You look at</span><output id="distv">38 cm</output></span><input type="range" id="dist" min="0" max="100" value="13" aria-describedby="why"></label>
+<label><span class="row"><span class="rd-label">Take apart</span><output id="apartv">0 %</output></span><input type="range" id="apart" min="0" max="100" value="0"></label>
+<div class="views" role="group" aria-label="View"><button class="rd-label" data-v="three" aria-pressed="true">Angle</button><button class="rd-label" data-v="front" aria-pressed="false">Front</button><button class="rd-label" data-v="side" aria-pressed="false">Side</button><button class="rd-label" data-v="eye" aria-pressed="false">Eye side</button></div>
+</div>
+<p class="readout" aria-live="polite"><b class="rd-title" id="state">Near lens on, +1.00</b><span class="rd-label" id="why">Closer than 60 cm: on</span></p>
+</section>
+
+<div class="rd-caps" id="how" style="border-top:0">
+<div class="rd-caps__item"><span class="rd-caps__num">01 Watch</span><h2 class="rd-title">Two cameras, one depth sensor.</h2><p>Each eye is photographed 30 times a second in invisible infrared light. A sensor on the bridge measures how far away things are.</p></div>
+<div class="rd-caps__item"><span class="rd-caps__num">02 Decide</span><h2 class="rd-title">Near, far, or no change.</h2><p>Your eyes turn inwards for near things. The chip turns that angle into a distance. Between 60 and 80 cm it keeps the lens as it is, so a laptop does not make it flicker.</p></div>
+<div class="rd-caps__item"><span class="rd-caps__num">03 Switch</span><h2 class="rd-title">No power means far.</h2><p>Your distance prescription is an ordinary lens and always there. A flat liquid crystal lens behind it adds +1.00 for near. Nothing slides, and there are no motors.</p></div>
+</div>
+
+<section class="rd-band" id="frame" style="padding-bottom:0">
+<div class="rd-band__head"><h2 class="rd-title">The frame.</h2><p class="rd-lead">Flat top, one rake per side, 6.5 mm deep. It prints without supports and folds on short steel pins.</p></div>
+<div class="revb"><figure class="rd-plate"><img src="img/revb_hero_black.webp" width="1400" height="812" alt="Black glasses with a flat top, raked sides and angular lenses, seen from the front left." loading="lazy"><figcaption class="rd-plate__cap"><span>Rendering</span><b>Black, front</b></figcaption></figure><figure class="rd-plate"><img src="img/revb_worn_black.webp" width="1400" height="1120" alt="The same glasses on a grey mannequin head." loading="lazy"><figcaption class="rd-plate__cap"><span>Rendering</span><b>On an average head</b></figcaption></figure></div>
+<div class="revb"><figure class="rd-plate"><img src="img/revb_exploded_bone.webp" width="1400" height="924" alt="The glasses taken apart: front, lenses, liquid crystal lenses, rear plate, nose pieces, camera covers, temples." loading="lazy"><figcaption class="rd-plate__cap"><span>Taken apart</span><b>13 screws, 4 pins</b></figcaption></figure><figure class="rd-plate"><img src="img/revb_rear_bone.webp" width="1400" height="812" alt="The eye side of the glasses in bone white, with the camera covers below the hinges." loading="lazy"><figcaption class="rd-plate__cap"><span>Eye side</span><b>Cameras behind the outer rim</b></figcaption></figure></div>
+<dl class="rd-spec"><div><dt>Front</dt><dd>140.0 x 44.8 x 6.5 mm</dd></div><div><dt>Lens</dt><dd>50.7 x 36.0 mm. An optician can cut it from the printed pattern</dd></div><div><dt>Weight</dt><dd>About 55 g complete, calculated</dd></div><div><dt>Fit</dt><dd>Drawn for a pupil distance of 59 mm. Another face needs the frame and the flex rebuilt from the scripts</dd></div></dl>
+</section>
+
+<section class="rd-band" id="boards" style="padding-bottom:0">
+<div class="rd-band__head"><h2 class="rd-title">Two boards, no wires across the front.</h2><p class="rd-lead">A flex circuit as thin as a sheet of paper runs from temple to temple, through the brow and both hinges. The main board hides in the right temple.</p></div>
+<div class="revb revb--wide"><figure class="rd-plate"><img src="img/revb_flex.webp" width="2000" height="691" alt="The flexible circuit board, both faces: a long dark strip over the brow with a camera area at each side and the Risso mark." loading="lazy"><figcaption class="rd-plate__cap"><span>Flex board, both faces</span><b>206 x 27 mm, 0.09 mm thin</b></figcaption></figure></div>
+<div class="revb revb--board"><figure class="rd-plate"><img src="img/board_core_medial.webp" alt="Main board, side towards the head: 50-pin connector, charging contacts, charger and supplies." loading="lazy"><figcaption class="rd-plate__cap"><span>Main board, inner side</span><b>Connector, charger, supplies</b></figcaption></figure><figure class="rd-plate"><img src="img/board_core_lateral.webp" alt="Main board, outer side: controller, two drivers and the antenna." loading="lazy"><figcaption class="rd-plate__cap"><span>Main board, outer side</span><b>Controller, drivers, antenna</b></figcaption></figure></div>
+<dl class="rd-spec"><div><dt>Main board</dt><dd>29.0 x 10.4 mm, 6 layers, ESP32-S3 in a 7 mm package</dd></div><div><dt>Flex</dt><dd>2 layers. 37 traces cross the right hinge</dd></div><div><dt>Lens drive</dt><dd>1 kHz square wave, 3.3 to 4.2 V</dd></div><div><dt>Rule checks</dt><dd>No violations in two KiCad versions</dd></div></dl>
+</section>
+
+<section class="rd-band" id="results">
+<div class="rd-band__head"><h2 class="rd-title">Tested on simulated eyes.</h2><p class="rd-lead">The eye tracker was tested on ray-traced eye pictures. The near or far decision was tested on twelve simulated wearers who look at a phone, a laptop, a person, a window and a far wall. Both are the code that runs on the chip. No real person has worn it.</p></div>
+<div class="nums"><div><b>99.9<small> %</small></b><p>of the time the lens is in the right state, indoors and calibrated.</p></div><div><b>0.28<small> s</small></b><p>until things are sharp again, for half of all looks. This assumes a lens that switches in 0.05 s.</p></div><div><b>93<small> %</small></b><p>right for a wearer who never did the five calibration looks.</p></div></div>
+<div class="duo" style="margin-top:40px"><figure class="rd-plate" style="margin:0"><img src="img/eyes_revb.webp" width="980" height="360" alt="Two simulated infrared eye pictures. A cross marks the pupil that the firmware found in each." loading="lazy"><figcaption class="rd-plate__cap"><span>Simulated eyes</span><b>Pupil found by the firmware</b></figcaption></figure>
+<dl class="rd-spec" style="border-top:1px solid var(--rd-line)"><div><dt>Calibrated</dt><dd>6 of 6 simulated people, with five looks</dd></div><div><dt>Error</dt><dd>0.14 dioptres in the distance, 0.17 when the glasses slip 1 mm</dd></div><div><dt>Slow lens</dt><dd>99.2 % right if the lens needs 0.6 s</dd></div><div><dt>Switching</dt><dd>7.5 times a minute, none of them wrong</dd></div></dl></div>
+</section>
+
+<section class="rd-band" id="open" data-theme="paper">
+<div class="rd-band__head"><h2 class="rd-title">What is not solved.</h2><p class="rd-lead">Everything above is a drawing, a calculation or a simulation. These are the open points.</p></div>
+<ol class="steps">
+<li><div><b class="rd-row-text">The switching lens</b><p>Such lenses exist in products and laboratories, but we found no bare one with a public price. Its size and voltage are assumptions here.</p></div></li>
+<li><div><b class="rd-row-text">The hinge</b><p>The flex bends every time the glasses fold. By calculation it lasts 800 to 2,400 folds: enough for a prototype, not for a product.</p></div></li>
+<li><div><b class="rd-row-text">Two cameras on one port</b><p>The chip has one camera port and the firmware swaps the cameras between frames. It runs in an emulator and has never met a real sensor.</p></div></li>
+<li><div><b class="rd-row-text">Battery</b><p>About 1 h 55 min with everything running, calculated.</p></div></li>
+</ol>
+</section>
+
+<section class="rd-band" id="files" style="padding-bottom:0">
+<div class="rd-band__head"><h2 class="rd-title">Files.</h2><p class="rd-lead">Print the frame first. Try one camera in a loose socket before you order any board.</p></div>
+<div class="files">
+<a class="rd-index-row" href="%SITE_URL%files/near-far-print-files.zip"><span class="rd-index-row__num">01</span><span class="rd-index-row__main"><span class="rd-index-row__title">Frame, to print</span><span class="rd-index-row__detail">Print plates (3MF), single parts (STL)</span></span><span class="rd-index-row__arrow" aria-hidden="true">&darr;</span></a>
+<a class="rd-index-row" href="%SITE_URL%files/near-far-lens-order-sheet.pdf"><span class="rd-index-row__num">02</span><span class="rd-index-row__main"><span class="rd-index-row__title">Lens sheet for the optician</span><span class="rd-index-row__detail">PDF, drawn 1:1 on letter paper</span></span><span class="rd-index-row__arrow" aria-hidden="true">&darr;</span></a>
+<a class="rd-index-row" href="%SITE_URL%files/near-far-flex-board.zip"><span class="rd-index-row__num">03</span><span class="rd-index-row__main"><span class="rd-index-row__title">Flex board, to order</span><span class="rd-index-row__detail">Gerbers, parts list, placement, notes</span></span><span class="rd-index-row__arrow" aria-hidden="true">&darr;</span></a>
+<a class="rd-index-row" href="%SITE_URL%files/near-far-main-board.zip"><span class="rd-index-row__num">04</span><span class="rd-index-row__main"><span class="rd-index-row__title">Main board, to order</span><span class="rd-index-row__detail">Gerbers, parts list, placement, notes</span></span><span class="rd-index-row__arrow" aria-hidden="true">&darr;</span></a>
+<a class="rd-index-row" href="%SITE_URL%files/near-far-firmware.zip"><span class="rd-index-row__num">05</span><span class="rd-index-row__main"><span class="rd-index-row__title">Firmware image</span><span class="rd-index-row__detail">ESP32-S3, with a flash script for PowerShell</span></span><span class="rd-index-row__arrow" aria-hidden="true">&darr;</span></a>
+<a class="rd-index-row" href="%REPO%"><span class="rd-index-row__num">06</span><span class="rd-index-row__main"><span class="rd-index-row__title">Everything else, on GitHub</span><span class="rd-index-row__detail">CAD scripts, KiCad projects, firmware, simulator, documents</span></span><span class="rd-index-row__arrow" aria-hidden="true">&rarr;</span></a>
+<a class="rd-index-row" href="rev-a.html"><span class="rd-index-row__num">07</span><span class="rd-index-row__main"><span class="rd-index-row__title">The first design</span><span class="rd-index-row__detail">Sliding lenses and motors, and why it changed</span></span><span class="rd-index-row__arrow" aria-hidden="true">&rarr;</span></a>
+</div>
+</section>
+
+<footer class="rd-footer" style="grid-template-columns:1fr"><a class="rd-byline" href="https://rissodesign.com"><svg class="rd-mark" viewBox="0 0 48 48" aria-hidden="true"><path class="rd-mark__frame" d="M12 3H45V45H3V12Z"/><path class="rd-mark__r" d="M17 37V13H27L32 18V22L27 27H17M23 27L30 34V37"/></svg><span>By Risso Design</span></a><span class="rd-footer__legal">A research prototype, not a medical device. Do not drive, cycle or climb stairs with it.</span></footer>
+<script src="vendor/three.r128.min.js"></script>
+<script src="viewer-b.js"></script>
+</body>
+</html>

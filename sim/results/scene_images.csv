@@ -1,0 +1,4 @@
+case,system,seeds,minutes,slider_mm_s,focus_rms_D,within_0p25_pct,ttf_median_s,ttf_p90_s,never_pct,wrong_per_min,moves_per_min,verg_rms_D,settled_rms_D,settled_within_0p25_pct,rms_phone,rms_laptop,rms_person,rms_window,rms_wall
+indoor,ours,2,1.0,4.50,0.4976,76.65,0.400,0.775,21.43,0.500,23.50,0.1737,0.1474,88.98,0.099,0.105,0.031,0.236,0.199
+indoor,ours, no re-zero,2,1.0,4.50,0.4902,80.91,0.426,0.973,14.29,1.000,23.50,0.1737,0.1341,93.89,0.123,0.117,0.037,0.162,0.173
+indoor,V2 list,2,1.0,4.50,0.6052,70.64,0.564,0.838,28.57,2.500,32.50,0.1737,0.3731,83.88,0.187,0.183,0.110,0.362,0.663

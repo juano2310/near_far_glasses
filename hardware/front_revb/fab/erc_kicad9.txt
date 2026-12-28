@@ -1,0 +1,12 @@
+ERC report (2026-12-27T14:28:49-0500, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Connector, liquid crystal, left cell/
+
+***** Sheet /Eye cameras/
+
+***** Sheet /Depth sensor, IR light/
+
+ ** ERC messages: 0  Errors 0  Warnings 0

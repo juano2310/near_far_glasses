@@ -1,0 +1,89 @@
+NEAR FAR FRONT Rev A, checks of 2026-12-27
+
+[KiCad 7.0.11 design rules]
+{}
+['** Found 0 DRC violations **', '** Found 0 unconnected pads **', '** Found 0 Footprint errors **']
+
+[Schematic against board]
+front.kicad_sch against front.kicad_pcb: 51 parts, 60 nets, 218 pins compared, 0 differences, 0 open connections; board-only: FID1, FID2, FID3, FID4
+
+[Solder mask webs, limit 0.22 mm]
+openings are 0.05 mm larger than the land on each side: a web of 0.12 mm means 0.22 mm between the lands
+F.Mask: 155 openings, smallest webs: 0.120 mm U1.B4 | U1.A3; 0.120 mm U1.B4 | U1.A4; 0.120 mm U1.B4 | U1.A5; 0.120 mm U1.C3 | U1.B4  -> all at or above 0.12 mm
+B.Mask: 82 openings, smallest webs: 0.150 mm C20.1 | C20.2; 0.150 mm C21.1 | C21.2; 0.150 mm C22.1 | C22.2; 0.150 mm C23.1 | C23.2  -> all at or above 0.12 mm
+
+[J1 mating map]
+J1: 50 contacts, both on ['F.Cu'], faces look at each other, along-row deviation 0.0001 mm, row offset 0.185 mm (receptacle lands lie 0.185 mm further out than header lands), 0 wrong
+
+[Flex: signals over motor lines, stiffener edges, mask areas]
+1  signals over motor lines, crossings up to 1.5 mm allowed
+   net          length  ground  supply   motor  longest piece over a motor line
+   CAML_D0       193.9   184.0     1.7    1.28   1.35
+   CAML_D1       191.4   182.2     1.7    1.28   1.35
+   CAML_D2       190.8   179.1     1.7    1.28   1.35
+   CAML_D3       188.4   181.1     1.7    1.28   1.35
+   CAML_FVLD     185.6   167.3     9.5    1.28   1.35
+   CAML_LVLD     186.2   173.5     2.7    1.28   1.35
+   CAML_MCLK     198.1   188.9     1.7    1.28   1.35
+   CAML_PCLK     194.9   187.9     1.7    1.28   1.35
+   CAML_TRIG     183.1    94.8     2.7    1.28   1.35
+   CAMR_D0        61.4    52.9     0.4    0.00   0.00
+   CAMR_D1        63.1    54.4     0.3    0.00   0.00
+   CAMR_D2        62.9    55.9     0.4    0.00   0.00
+   CAMR_D3        64.6    52.8     0.4    0.00   0.00
+   CAMR_FVLD      62.1    52.0     0.5    0.00   0.00
+   CAMR_LVLD      60.4    35.5     0.5    0.00   0.00
+   CAMR_MCLK      59.3    52.1     0.4    0.00   0.00
+   CAMR_PCLK      61.6    54.2     0.4    0.00   0.00
+   CAMR_TRIG      61.9    52.1     3.2    0.00   0.00
+   HALL_L        115.2    12.8    98.9    0.71   0.74
+   HALL_R         61.4     0.0    11.4    0.64   0.67
+   SCL0          155.1    34.6    99.7    3.78   1.38
+   SCL1          188.6   175.1     2.8    1.28   1.35
+   SDA0          156.2    37.4    88.6    3.76   1.38
+   SDA1          189.2   172.2    10.2    1.28   1.35
+   TOF_INT       109.1    12.5    88.8    1.28   1.35
+   TOF_IO          1.0     1.0     0.0    0.00   0.00
+   TOF_LPN       111.8    18.9    88.2    1.28   1.35
+   TOF_RST         1.5     1.5     0.0    0.00   0.00
+   all together 25.53 mm over motor lines: crossings only
+2  lands against the stiffeners (0.5 mm)
+   J1              59 lands on it
+   depth sensor    31 lands on it
+   left cell        4 lands on it
+   camera left     35 lands on it
+   camera right    35 lands on it
+   0 lands across an edge or closer than 0.5 mm to it; smallest distance from a land to the edge it stands inside: 0.15 mm
+3  photo-imageable mask
+   7 areas, 1223 of 2646 mm2; 0 openings outside; an opening keeps 0.31 mm to the border, an area 1.55 mm to a fold line (the bends reach 0.6 mm at the cameras and 1.0 mm at the temples)
+
+[Camera connectors after folding]
+J3: 24 lands under the pins of the left module, rear copper face looks along -n (towards the module's plug): -1.000 (must be -1)
+J2: 24 lands under the pins of the right module, rear copper face looks along -n (towards the module's plug): -1.000 (must be -1)
+camera connectors: 0 wrong, largest offset along the row 0.000 mm
+
+[Second opinion: KiCad 9.0.8, all severities]
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+electrical rules: Found 0 violations
+
+[Gerbers and drill file read back with a second library]
+front: outline 206.79 x 41.69 mm
+  holes 329, vias on the board 329
+  vias without a hole at the same place: 0
+  front-B_Cu.gbl                                793 objects 
+  front-B_Mask.gbs                               82 objects 
+  front-B_Paste.gbp                              76 objects 
+  front-B_Silkscreen.gbo                         90 objects 
+  front-Edge_Cuts.gm1                            96 objects 
+  front-F_Cu.gtl                               1379 objects 
+  front-F_Mask.gts                              155 objects 
+  front-F_Paste.gtp                             138 objects 
+  front-F_Silkscreen.gto                        254 objects 
+  front-Flex_mask_areas.gbr                       7 objects 
+  front-Fold_lines.gbr                            4 objects reaches past the outline
+  front-Stiffener_front_FR4_0_2mm.gbr            28 objects 
+  front-Stiffener_rear_FR4_0_3mm.gbr             28 objects 
+  front-drl_map.gbr                            1136 objects reaches past the outline
+  result: OK

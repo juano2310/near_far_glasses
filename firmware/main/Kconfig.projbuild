@@ -1,0 +1,18 @@
+menu "Near Far"
+
+    config NF_FRAME_REVB
+        bool "Rev B: thin frame, liquid crystal lens"
+        default n
+        help
+            The thin frame with a prescription lens and one switched power. Camera and light positions, pupil distance and the
+            lens driver differ from Rev A. The CORE board is the same.
+
+    config NF_FAKE_SENSORS
+        bool "Emulator build: pretend cameras, depth sensor and carriages"
+        default n
+        help
+            Replaces the DMA stream of the cameras, the depth sensor's raw results and the hall switches with a scene
+            player, for QEMU. The nibble unpacking, tracker, fusion, focus and step generation run unchanged.
+            Never flash this into glasses.
+
+endmenu

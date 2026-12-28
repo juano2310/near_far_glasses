@@ -1,0 +1,12 @@
+case                         system             rms D   <0.25 | settled   <0.25 | median s  90 % s  never  wrong  moves verg D | settled rms: phone laptop person window wall
+TWO  switches 7.5/min  wrong 0.00/min  right state 99.91 % (blurred far 0.07 %, blurred near 0.02 %)  time to sharp median 0.28 s, 90 % 0.57 s  never 0 of 336
+indoor                       ours               0.531   77.5% |   0.174   90.5% |    0.56    0.90    20%   1.96   24.6  0.179 | 0.14 0.11 0.05 0.28 0.23
+    events: saccade flagged after 42 ms (median), 92 ms (90 %), 99 extra flags per minute; blink held after 63 ms, 72 ms, 719 of 724 seen. Vergence off by more than 0.6 D in 0.51 % of steady frames
+TWO  switches 7.6/min  wrong 0.00/min  right state 99.91 % (blurred far 0.07 %, blurred near 0.02 %)  time to sharp median 0.28 s, 90 % 0.56 s  never 1 of 336
+indoor, 1 mm slip half way   ours               0.532   77.2% |   0.176   90.2% |    0.57    0.90    20%   1.90   24.6  0.180 | 0.14 0.11 0.05 0.28 0.23
+TWO  switches 7.6/min  wrong 0.00/min  right state 99.87 % (blurred far 0.12 %, blurred near 0.02 %)  time to sharp median 0.35 s, 90 % 0.66 s  never 4 of 332
+5 klux                       ours               0.564   76.4% |   0.197   90.4% |    0.60    1.00    22%   2.77   26.5  0.179 | 0.15 0.11 0.21 0.33 0.18
+TWO  switches 7.5/min  wrong 0.04/min  right state 98.98 % (blurred far 0.69 %, blurred near 0.33 %)  time to sharp median 0.51 s, 90 % 1.01 s  never 11 of 337
+left eye not tracked         ours               0.661   76.2% |   0.327   92.0% |    0.68    1.05    28%   0.42   15.9  0.000 | 0.28 0.28 0.11 0.23 0.56
+TWO  switches 9.0/min  wrong 0.50/min  right state 93.39 % (blurred far 4.78 %, blurred near 1.83 %)  time to sharp median 0.35 s, 90 % 1.27 s  never 36 of 374
+never calibrated             ours               0.756   63.5% |   0.596   73.0% |    0.47    0.90    30%   2.29   23.0  1.185 | 0.48 0.49 0.33 0.88 0.75

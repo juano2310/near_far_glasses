@@ -1,0 +1,1 @@
+schematic pins 39, board pads 39, mismatches 0, unrouted 0, tracks 54, vias 27

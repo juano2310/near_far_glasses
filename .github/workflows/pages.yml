@@ -1,0 +1,54 @@
+# Puts the web site together and publishes it: https://juano2310.github.io/near_far_glasses/
+# One-time setup: Settings > Pages > Build and deployment > Source: GitHub Actions
+name: Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'tools/build_site.py'
+      - 'docs/rev_b.md'
+      - 'hardware/cad/revb/out/**'
+      - 'hardware/front_revb/fab/**'
+      - 'hardware/core/fab/**'
+      - 'firmware/release/revb/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the site's address
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: python3 tools/build_site.py --site-url "$SITE_URL" --repo "$REPO_URL" -o _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

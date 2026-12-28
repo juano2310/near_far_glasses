@@ -1,0 +1,793 @@
+{
+ "front_body": {
+  "mat": "ASA",
+  "off": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "front_bezel": {
+  "mat": "ASA",
+  "off": [
+   0.0,
+   0.0,
+   64.0
+  ]
+ },
+ "temple_key_L": {
+  "mat": "PA-CF",
+  "off": [
+   26.0,
+   0.0,
+   34.0
+  ]
+ },
+ "temple_key_R": {
+  "mat": "PA-CF",
+  "off": [
+   -26.0,
+   0.0,
+   34.0
+  ]
+ },
+ "carriage_L": {
+  "mat": "ASA",
+  "off": [
+   0.0,
+   0.0,
+   36.0
+  ]
+ },
+ "carriage_R": {
+  "mat": "ASA",
+  "off": [
+   -0.0,
+   0.0,
+   36.0
+  ]
+ },
+ "slider_adapter_L": {
+  "mat": "ASA",
+  "off": [
+   0.0,
+   30.0,
+   36.0
+  ]
+ },
+ "slider_adapter_R": {
+  "mat": "ASA",
+  "off": [
+   -0.0,
+   30.0,
+   36.0
+  ]
+ },
+ "slider_tray_L": {
+  "mat": "ASA",
+  "off": [
+   0.0,
+   34.0,
+   24.0
+  ]
+ },
+ "slider_tray_R": {
+  "mat": "ASA",
+  "off": [
+   -0.0,
+   34.0,
+   24.0
+  ]
+ },
+ "camera_mount_L": {
+  "mat": "ASA",
+  "off": [
+   0.0,
+   -8.0,
+   -30.0
+  ]
+ },
+ "camera_mount_R": {
+  "mat": "ASA",
+  "off": [
+   -0.0,
+   -8.0,
+   -30.0
+  ]
+ },
+ "temple_left_shell": {
+  "mat": "ASA",
+  "off": [
+   42.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "temple_left_lid": {
+  "mat": "ASA",
+  "off": [
+   -2.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "temple_right_shell": {
+  "mat": "ASA",
+  "off": [
+   -42.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "temple_right_lid": {
+  "mat": "ASA",
+  "off": [
+   2.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "ear_tip_short_L": {
+  "mat": "TPU",
+  "off": [
+   42.0,
+   0.0,
+   -58.0
+  ]
+ },
+ "ear_tip_short_R": {
+  "mat": "TPU",
+  "off": [
+   -42.0,
+   0.0,
+   -58.0
+  ]
+ },
+ "nose_pad_S_L": {
+  "mat": "TPU",
+  "off": [
+   0.0,
+   -4.0,
+   -16.0
+  ]
+ },
+ "nose_pad_S_R": {
+  "mat": "TPU",
+  "off": [
+   -0.0,
+   -4.0,
+   -16.0
+  ]
+ },
+ "plate_rear_L": {
+  "mat": "PMMA",
+  "off": [
+   0.0,
+   0.0,
+   18.0
+  ]
+ },
+ "plate_rear_R": {
+  "mat": "PMMA",
+  "off": [
+   -0.0,
+   0.0,
+   18.0
+  ]
+ },
+ "plate_front_L": {
+  "mat": "PMMA",
+  "off": [
+   0.0,
+   0.0,
+   44.0
+  ]
+ },
+ "plate_front_R": {
+  "mat": "PMMA",
+  "off": [
+   -0.0,
+   0.0,
+   44.0
+  ]
+ },
+ "slider_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   34.0,
+   36.0
+  ]
+ },
+ "slider_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   34.0,
+   36.0
+  ]
+ },
+ "slider_nut_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   34.0,
+   36.0
+  ]
+ },
+ "slider_nut_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   34.0,
+   36.0
+  ]
+ },
+ "rod_upper_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   0.0,
+   50.0
+  ]
+ },
+ "rod_upper_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   0.0,
+   50.0
+  ]
+ },
+ "rod_lower_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   0.0,
+   50.0
+  ]
+ },
+ "rod_lower_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   0.0,
+   50.0
+  ]
+ },
+ "spring_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   0.0,
+   36.0
+  ]
+ },
+ "spring_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   0.0,
+   36.0
+  ]
+ },
+ "magnet_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   0.0,
+   30.0
+  ]
+ },
+ "magnet_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   0.0,
+   30.0
+  ]
+ },
+ "camera_L": {
+  "mat": "module",
+  "off": [
+   0.0,
+   -4.0,
+   -14.0
+  ]
+ },
+ "camera_R": {
+  "mat": "module",
+  "off": [
+   -0.0,
+   -4.0,
+   -14.0
+  ]
+ },
+ "ir_filter_L": {
+  "mat": "acrylic",
+  "off": [
+   0.0,
+   -4.0,
+   -24.0
+  ]
+ },
+ "ir_filter_R": {
+  "mat": "acrylic",
+  "off": [
+   -0.0,
+   -4.0,
+   -24.0
+  ]
+ },
+ "led_a_L": {
+  "mat": "led",
+  "off": [
+   0.0,
+   0.0,
+   4.0
+  ]
+ },
+ "led_a_R": {
+  "mat": "led",
+  "off": [
+   -0.0,
+   0.0,
+   4.0
+  ]
+ },
+ "led_b_L": {
+  "mat": "led",
+  "off": [
+   0.0,
+   0.0,
+   4.0
+  ]
+ },
+ "led_b_R": {
+  "mat": "led",
+  "off": [
+   -0.0,
+   0.0,
+   4.0
+  ]
+ },
+ "hall_L": {
+  "mat": "ic",
+  "off": [
+   0.0,
+   0.0,
+   14.0
+  ]
+ },
+ "hall_R": {
+  "mat": "ic",
+  "off": [
+   -0.0,
+   0.0,
+   14.0
+  ]
+ },
+ "tof": {
+  "mat": "ic",
+  "off": [
+   0.0,
+   0.0,
+   20.0
+  ]
+ },
+ "tof_stiffener": {
+  "mat": "FR4",
+  "off": [
+   0.0,
+   0.0,
+   8.0
+  ]
+ },
+ "cell_L": {
+  "mat": "cell",
+  "off": [
+   20.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "cell_R": {
+  "mat": "cell",
+  "off": [
+   -20.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "core": {
+  "mat": "board",
+  "off": [
+   -20.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "flex_flat_L": {
+  "mat": "flex",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_flat_R": {
+  "mat": "flex",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_camera_flap_L": {
+  "mat": "flex",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_camera_flap_R": {
+  "mat": "flex",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_bend_L": {
+  "mat": "flex",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_bend_R": {
+  "mat": "flex",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_tail_left": {
+  "mat": "flex",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_tail_right": {
+  "mat": "flex",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_parts_left": {
+  "mat": "ic",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_tail_parts_left": {
+  "mat": "ic",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_flap_parts_left": {
+  "mat": "ic",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_camera_stiffener_L": {
+  "mat": "FR4",
+  "off": [
+   0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_camera_stiffener_R": {
+  "mat": "FR4",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_parts_right": {
+  "mat": "ic",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_tail_parts_right": {
+  "mat": "ic",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "flex_flap_parts_right": {
+  "mat": "ic",
+  "off": [
+   -0.0,
+   0.0,
+   10.0
+  ]
+ },
+ "screw_bezel_0": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   0.0,
+   -16.0
+  ]
+ },
+ "screw_bezel_1_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   0.0,
+   -16.0
+  ]
+ },
+ "screw_bezel_1_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   0.0,
+   -16.0
+  ]
+ },
+ "screw_camera_L": {
+  "mat": "steel",
+  "off": [
+   0.0,
+   -8.0,
+   -44.0
+  ]
+ },
+ "screw_camera_R": {
+  "mat": "steel",
+  "off": [
+   -0.0,
+   -8.0,
+   -44.0
+  ]
+ },
+ "cover_window_L": {
+  "mat": "PMMA",
+  "off": [
+   0.0,
+   0.0,
+   84.0
+  ]
+ },
+ "cover_window_R": {
+  "mat": "PMMA",
+  "off": [
+   -0.0,
+   0.0,
+   84.0
+  ]
+ },
+ "screw_key_0_L": {
+  "mat": "steel",
+  "off": [
+   10.0,
+   0.0,
+   0.0
+  ]
+ },
+ "screw_key_0_R": {
+  "mat": "steel",
+  "off": [
+   -10.0,
+   0.0,
+   0.0
+  ]
+ },
+ "screw_key_1_L": {
+  "mat": "steel",
+  "off": [
+   10.0,
+   0.0,
+   0.0
+  ]
+ },
+ "screw_key_1_R": {
+  "mat": "steel",
+  "off": [
+   -10.0,
+   0.0,
+   0.0
+  ]
+ },
+ "screw_lid_L": {
+  "mat": "steel",
+  "off": [
+   -14.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "screw_lid_R": {
+  "mat": "steel",
+  "off": [
+   14.0,
+   0.0,
+   -34.0
+  ]
+ },
+ "border_print_L": {
+  "mat": "gloss",
+  "off": [
+   0.0,
+   0.0,
+   84.0
+  ]
+ },
+ "border_print_R": {
+  "mat": "gloss",
+  "off": [
+   -0.0,
+   0.0,
+   84.0
+  ]
+ },
+ "dock_clip": {
+  "mat": "ASA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "dock"
+ },
+ "dock_cover": {
+  "mat": "ASA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "dock"
+ },
+ "dock_latch": {
+  "mat": "PETG",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "dock"
+ },
+ "dock_board": {
+  "mat": "board",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "dock"
+ },
+ "phantom_base": {
+  "mat": "PLA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "phantom"
+ },
+ "phantom_eye_L": {
+  "mat": "PLA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "phantom"
+ },
+ "cabochon_L": {
+  "mat": "glass",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "phantom"
+ },
+ "phantom_eye_R": {
+  "mat": "PLA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "phantom"
+ },
+ "cabochon_R": {
+  "mat": "glass",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "phantom"
+ },
+ "rig_face": {
+  "mat": "PLA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "rig"
+ },
+ "rig_base": {
+  "mat": "PLA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "rig"
+ },
+ "rig_eye": {
+  "mat": "PLA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "rig"
+ },
+ "rig_cabochon": {
+  "mat": "glass",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "rig"
+ },
+ "rig_camera_mount": {
+  "mat": "ASA",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "rig"
+ },
+ "rig_camera": {
+  "mat": "module",
+  "off": [
+   0,
+   0,
+   0
+  ],
+  "set": "rig"
+ }
+}

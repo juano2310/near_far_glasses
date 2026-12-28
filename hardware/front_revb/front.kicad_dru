@@ -1,0 +1,8 @@
+(version 1)
+# Near Far FRONT Rev B. The general limits (0.10 mm track and gap, 0.20/0.45 mm vias, 0.20 mm to the edge) are in the board setup.
+# Hinge, camera folds and LED steps are rule areas on the board: traces may cross, vias and parts may not.
+(rule "Supply traces"
+  (constraint track_width (min 0.12mm))
+  (condition "A.NetName == 'V31' || A.NetName == 'VBAT_L' || A.NetName == 'V28' || A.NetName == 'V15' || A.NetName == 'LC_*'"))
+(rule "Copper to the laser cut edge"
+  (constraint edge_clearance (min 0.20mm)))

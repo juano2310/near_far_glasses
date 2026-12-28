@@ -1,0 +1,2 @@
+# On top of sdkconfig.defaults: the thin frame, Rev B
+CONFIG_NF_FRAME_REVB=y

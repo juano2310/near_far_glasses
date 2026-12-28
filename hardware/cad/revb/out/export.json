@@ -1,0 +1,235 @@
+{
+ "front": {
+  "size": [
+   140.0,
+   44.8,
+   11.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 7.51,
+  "on_bed": "visible face on the bed"
+ },
+ "rear_plate": {
+  "size": [
+   138.0,
+   41.4,
+   3.2
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.78,
+  "on_bed": "eye side on the bed, rings up"
+ },
+ "front_base4": {
+  "size": [
+   140.0,
+   44.8,
+   12.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 9.34,
+  "on_bed": "visible face on the bed"
+ },
+ "rear_plate_base4": {
+  "size": [
+   138.0,
+   41.4,
+   4.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.88,
+  "on_bed": "eye side on the bed, rings up"
+ },
+ "nose_piece_L": {
+  "size": [
+   13.8,
+   28.1,
+   7.4
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.55,
+  "on_bed": "joint face on the bed"
+ },
+ "camera_pod_L": {
+  "size": [
+   16.1,
+   22.1,
+   7.9
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.48,
+  "on_bed": "joint face on the bed"
+ },
+ "nose_piece_high_L": {
+  "size": [
+   12.7,
+   27.3,
+   6.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.41,
+  "on_bed": "joint face on the bed"
+ },
+ "nose_piece_R": {
+  "size": [
+   13.8,
+   28.1,
+   7.4
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.55,
+  "on_bed": "joint face on the bed"
+ },
+ "camera_pod_R": {
+  "size": [
+   16.1,
+   22.1,
+   7.9
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.48,
+  "on_bed": "joint face on the bed"
+ },
+ "nose_piece_high_R": {
+  "size": [
+   12.7,
+   27.3,
+   6.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.41,
+  "on_bed": "joint face on the bed"
+ },
+ "temple_shell_L": {
+  "size": [
+   98.8,
+   14.4,
+   8.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 2.82,
+  "on_bed": "outer face on the bed"
+ },
+ "temple_lid_L": {
+  "size": [
+   92.5,
+   14.4,
+   2.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.23,
+  "on_bed": "outer face on the bed"
+ },
+ "ear_tip_L": {
+  "size": [
+   39.2,
+   26.1,
+   5.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.8,
+  "on_bed": "flat"
+ },
+ "temple_shell_R": {
+  "size": [
+   98.8,
+   14.4,
+   8.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 2.89,
+  "on_bed": "outer face on the bed"
+ },
+ "temple_lid_R": {
+  "size": [
+   92.5,
+   14.4,
+   3.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.23,
+  "on_bed": "outer face on the bed"
+ },
+ "ear_tip_R": {
+  "size": [
+   39.2,
+   26.1,
+   5.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.8,
+  "on_bed": "flat"
+ },
+ "lens_pattern_L": {
+  "size": [
+   50.7,
+   36.0,
+   2.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 3.05,
+  "on_bed": "flat, cross up"
+ },
+ "lens_pattern_R": {
+  "size": [
+   50.7,
+   36.0,
+   2.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 3.05,
+  "on_bed": "flat, cross up"
+ },
+ "plate 1_frame_flat_lens": {
+  "parts": 10,
+  "size": [
+   284,
+   87
+  ]
+ },
+ "plate 2_ear_tips_tpu": {
+  "parts": 2,
+  "size": [
+   84,
+   26
+  ]
+ },
+ "plate 3_lens_patterns_clear": {
+  "parts": 2,
+  "size": [
+   107,
+   36
+  ]
+ },
+ "plate 4_front_for_ordinary_lens": {
+  "parts": 2,
+  "size": [
+   284,
+   45
+  ]
+ },
+ "plate 5_nose_piece_L_high_bridge": {
+  "parts": 2,
+  "size": [
+   61,
+   13
+  ]
+ }
+}

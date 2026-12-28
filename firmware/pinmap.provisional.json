@@ -1,0 +1,13 @@
+{
+  "CAMR_D0": 4, "CAMR_D1": 5, "CAMR_D2": 6, "CAMR_D3": 7,
+  "CAMR_PCLK": 15, "CAMR_FVLD": 16, "CAMR_LVLD": 17, "CAMR_TRIG": 8,
+  "CAML_D0": 9, "CAML_D1": 10, "CAML_D2": 11, "CAML_D3": 12,
+  "CAML_PCLK": 13, "CAML_FVLD": 14, "CAML_LVLD": 21, "CAML_TRIG": 3,
+  "CAM_MCLK": 2, "CAM_EN": 18,
+  "SDA0": 33, "SCL0": 34, "SDA1": 35, "SCL1": 36,
+  "TOF_LPN": 43, "TOF_INT": 44,
+  "HALL_R": 37, "HALL_L": 38,
+  "STCK_R": 39, "STCK_L": 40, "DIR_R": 45, "DIR_L": 46, "STBY": 41, "EN_FLT": 42,
+  "IR_PWM": 47, "VBAT_SENSE": 1, "BTN": 0,
+  "USB_DM": 19, "USB_DP": 20
+}

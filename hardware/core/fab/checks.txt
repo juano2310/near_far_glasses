@@ -1,0 +1,42 @@
+NEAR FAR CORE Rev A, checks of 2026-12-27
+
+[KiCad 7.0.11 design rules]
+{}
+['** Found 0 DRC violations **', '** Found 0 unconnected pads **', '** Found 0 Footprint errors **']
+
+[Schematic against board]
+core.kicad_sch against core.kicad_pcb: 86 parts, 93 nets, 327 pins compared, 0 differences, 0 open connections
+
+[Solder mask webs, limit 0.22 mm]
+F.Mask: 158 openings, smallest webs: 0.220 mm C29.1 | R22.1; 0.220 mm C29.2 | R22.2; 0.220 mm D2.1 | D1.2; 0.220 mm D2.2 | D1.1  -> all at or above 0.22 mm
+B.Mask: 171 openings, smallest webs: 0.220 mm L1.1 | C31.1; 0.220 mm TP4.1 | TP6.1; 0.220 mm U1.1 | U1.2; 0.220 mm U1.10 | U1.11  -> all at or above 0.22 mm
+
+[J1 mating map]
+J1: 50 contacts, both on ['F.Cu'], faces look at each other, along-row deviation 0.0001 mm, row offset 0.185 mm (receptacle lands lie 0.185 mm further out than header lands), 0 wrong
+
+[Second opinion: KiCad 9.0.8, all severities]
+Found 0 violations
+Found 0 unconnected items
+Found 2 schematic parity issues
+electrical rules: Found 0 violations
+
+[Gerbers and drill file read back with a second library]
+core: outline 29.00 x 10.40 mm
+  holes 185, vias on the board 185
+  vias without a hole at the same place: 0
+  core-B_Cu.gbl                                 761 objects 
+  core-B_Mask.gbs                               171 objects 
+  core-B_Paste.gbp                              181 objects 
+  core-B_Silkscreen.gbo                         192 objects 
+  core-Edge_Cuts.gm1                              8 objects 
+  core-F_Cu.gtl                                 790 objects 
+  core-F_Mask.gts                               158 objects 
+  core-F_Paste.gtp                              153 objects 
+  core-F_Silkscreen.gto                         217 objects 
+  core-In1_Cu.g2                                186 objects 
+  core-In2_Cu.g3                                437 objects 
+  core-In3_Cu.g4                                286 objects 
+  core-In4_Cu.g5                                186 objects 
+  core-Vias_filled_and_capped.gbr               116 objects 
+  core-drl_map.gbr                              767 objects reaches past the outline
+  result: OK

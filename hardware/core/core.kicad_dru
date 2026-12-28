@@ -1,0 +1,10 @@
+(version 1)
+# Near Far CORE. The general limits (0.10 mm track and gap, 0.20/0.40 mm vias, 0.20 mm to the edge) are in the board setup.
+(rule "Antenna line, 50 ohm over L5"
+  (constraint track_width (min 0.15mm) (max 0.15mm))
+  (condition "A.NetClass == 'RF'"))
+(rule "Coil and supply traces"
+  (constraint track_width (min 0.15mm))
+  (condition "A.NetClass == 'Motor' || A.NetClass == 'Rail'"))
+(rule "Copper to the routed edge"
+  (constraint edge_clearance (min 0.20mm)))

@@ -1,0 +1,10 @@
+** Drc report for /home/claude/near_far/hardware/front_revb/front.kicad_pcb **
+** Created on 2026-12-27 14:26:05 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

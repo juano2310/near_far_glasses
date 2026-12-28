@@ -1,0 +1,636 @@
+NEAR FAR firmware v0.1.0, emulator evidence, 2026-12-27. Made by tools/release.sh. QEMU: QEMU emulator version 9.2.2 (esp_develop_9.2.2_20260417)
+QEMU has no LCD_CAM, I2C, ADC, radio or GPIO read-back. Anything that depends on them is NOT shown here.
+
+######## 1. RELEASE IMAGE (4013b1df27532e62...), nothing connected: starts, names what is missing, answers, keeps settings over a restart
+$ qemu-system-xtensa -nographic -machine esp32s3 -m 2M -drive file=qemu_flash.bin,if=mtd,format=raw -drive file=qemu_efuse.bin,if=none,format=raw,id=efuse -global driver=nvram.esp32s3.efuse,property=drive,value=efuse -serial mon:stdio
+Adding SPI flash device
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x4 (SPI_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1120
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xb2c
+load:0x403cb700,len:0x2d80
+entry 0x403c88a8
+I (257) esp_psram: Found 2MB PSRAM device
+I (264) esp_psram: Speed: 80MHz
+I (265) cpu_start: Multicore app
+I (276) esp_psram: SPI SRAM memory test OK
+I (293) cpu_start: Pro cpu start user code
+I (293) cpu_start: cpu freq: 240000000 Hz
+I (294) app_init: Application information:
+I (294) app_init: Project name:     near_far
+I (294) app_init: App version:      0.1.0
+I (294) app_init: Compile time:     Dec 27 2026 06:07:10
+I (294) app_init: ELF file SHA256:  88b0fd6ad...
+I (295) app_init: ESP-IDF:          v5.4.1
+I (295) efuse_init: Min chip rev:     v0.0
+I (295) efuse_init: Max chip rev:     v0.99 
+I (295) efuse_init: Chip rev:         v0.2
+I (295) heap_init: Initializing. RAM available for dynamic allocation:
+I (296) heap_init: At 3FCA3918 len 00045DF8 (279 KiB): RAM
+I (296) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (297) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (297) heap_init: At 600FE120 len 00001EC8 (7 KiB): RTCRAM
+I (299) esp_psram: Adding pool of 2048K of PSRAM memory to heap allocator
+I (305) spi_flash: detected chip: gd
+I (305) spi_flash: flash io: dio
+I (311) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (311) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (312) esp_core_dump_flash: Init core dump to flash
+I (313) esp_core_dump_flash: Found partition 'coredump' @ 620000 65536 bytes
+I (316) coexist: coex firmware version: e727207
+I (319) coexist: coexist rom version e7ae62f
+I (336) main_task: Started on CPU0
+I (361) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (375) main_task: Calling app_main()
+I (378) main: NEAR FAR 0.1.0, esp32s3
+I (379) main: last reset: power on. This is an emulator: radio, ADC and I2C are not there
+I (1293) settings: schema 1, 0 of 47 settings changed, eye calibration no, optics calibration no
+I (1316) pins: CAMR_D0    16   CAMR_D1    17   CAMR_D2    11   CAMR_D3    21   CAMR_PCLK  15   
+I (1319) pins: CAMR_FVLD  18   CAMR_LVLD  10   CAMR_TRIG  14   CAML_D0    33   CAML_D1    34   
+I (1320) pins: CAML_D2    35   CAML_D3    36   CAML_PCLK  47   CAML_FVLD  40   CAML_LVLD  39   
+I (1321) pins: CAML_TRIG  41   CAM_MCLK   48   CAM_EN      3   SDA0       12   SCL0       13   
+I (1322) pins: SDA1       37   SCL1       38   TOF_LPN     8   TOF_INT     9   HALL_R     44   
+I (1322) pins: HALL_L     42   STCK_R      7   STCK_L      6   DIR_R      45   DIR_L      46   
+I (1323) pins: STBY        4   EN_FLT      5   IR_PWM      2   VBAT_SENSE  1   BTN         0   
+I (1328) pins: USB_DM     19   USB_DP     20   CHG_STAT   43   
+W (1523) cam: left eye: no camera (id 0x0000, ESP_ERR_INVALID_STATE)
+W (1652) cam: right eye: no camera (id 0x0000, ESP_ERR_INVALID_STATE)
+I (1676) main: up. 46 kB internal and 2005 kB PSRAM free. `help` lists the commands
+I (1697) main_task: Returned from app_main()
+E (1762) motor: driver fault 1
+W (2776) power: homing again, try 2 of 3
+E (2793) motor: driver fault 2
+W (3826) power: homing again, try 3 of 3
+E (3848) motor: driver fault 3, giving up until `motor clear`
+I (5695) test: ok    processor     ESP32-S3 rev 0.2, flash 8 MB                 
+I (5695) test: ok    psram         2048 kB                                      
+I (5696) test: ok    memory        51 kB internal free, 46 kB lowest            
+I (5696) test: ok    last reset    power on                                     
+I (5699) test: ok    nibble packer both orders                                  
+I (5699) test: skip  battery       no ADC in the emulator                       
+I (5700) test: FAIL  i2c right     SDA LOW, SCL LOW                             pull-ups missing, J1 not seated, or a chip without power
+I (5700) test: FAIL  i2c left      SDA LOW, SCL LOW                             pull-ups missing, J1 not seated, or a chip without power
+I (5703) test: FAIL  camera right  no answer at 0x24 (id 0x0000)                tail seated? V28 and V15 up? MCLK at the module?
+I (5703) test: FAIL  camera left   no answer at 0x24 (id 0x0000)                tail seated? V28 and V15 up? MCLK at the module?
+I (5707) test: skip  ir interlock  needs a camera that sees the light           
+I (5707) test: FAIL  depth sensor  no answer at 0x29, 0.0 Hz, 0 of 64 zones     J1 seated? LPN high? V31 at the sensor?
+I (5707) test: FAIL  motor drivers FAULT, 3 faults                              EN/FAULT held low: short, wrong motor wiring, or no pull-up. `motor clear`
+I (5707) test: warn  slider right  not homed at +0.00 mm, hall sees magnet      `selftest full` homes and moves
+I (5707) test: warn  slider left   not homed at +0.00 mm, hall sees magnet      `selftest full` homes and moves
+I (5707) test: skip  bluetooth     off, 0 bonds                                 
+I (5707) test: warn  eye cal       missing, nominal eye in use                  `cal eye` with the glasses on
+I (5707) test: warn  optics cal    missing, design values in use                `lens mm`, then `cal far` and `cal near`
+I (5707) test: 6 failed
+ver
+Near Far 0.1.0, built Dec 27 2026 06:07:10, IDF v5.4.1
+pins from hardware/pinmap.json
+running in an emulator
+status
+active, lens auto, battery 0.00 V (unknown), up 6 s
+eyes    lost, 0 of 0 frames/s used, tracked 0 / 0, 0.0 + 0.0 ms per frame
+gaze    +0.0, +0.0 deg, cell 3.5, 3.5, vergence 0.00 D
+demand  0.00 D from hold (depth 0.00 D), bias +0.00 D
+focus   safe, 0.00 D, 0 moves, photon to command 0.0 ms
+lens    right +0.00 mm, left +0.00 mm
+depth   0.0 Hz, 0 zones, 0 errors
+light   off at 25 %, interlock not proven
+step isr 46.9 us max
+cam
+0.0 frames/s, period 0 us, phase +0 us, 0 skipped, 0 resyncs, 0 restarts for one eye
+left  id 0000, 0 frames, 0 short, 0 silent, 0 overrun, last 0 of 61 chunks, mean 0, 32 lines, 1x
+right id 0000, 0 frames, 0 short, 0 silent, 0 overrun, last 0 of 61 chunks, mean 0, 32 lines, 1x
+cam measure l
+MCLK 0.00 MHz (want 24)
+camera does not answer on I2C
+motor home
+error: driver fault: `motor clear`
+ir on
+on while a camera exposes, duty 25 %, fault 0
+tof once
+error: no frame: no answer at 0x29
+get cam.exp
+cam.exp = 32 (2 to 250, default 32): exposure in lines of 64 us (start value, or fixed)
+set cam.exp 9999
+error: cam.exp takes 2 to 250
+frobnicate
+error: no command `frobnicate`. `help` lists them
+set pd 60
+pd = 60, `save` keeps it
+save
+saved
+tasks
+task             core prio  stack left  cpu
+nf_cmd              0    6     3468    1.1 %
+nf_uart_rx          0    4     1332    0.2 %
+IDLE1               1    0      748   78.9 %
+IDLE0               0    0      756   70.0 %
+nf_cam              1   22     2008    0.5 %
+nf_eye              1   15     8968    0.6 %
+nf_sys              0    5     3116    1.1 %
+nf_tof              0   12     2672    0.3 %
+nf_motor            0   18     1184    0.8 %
+esp_timer           0   22     3320    0.0 %
+nf_usb_tx           0    8     2248    0.0 %
+nf_usb_rx           0    9     1564    0.0 %
+ipc1                1   24      416   19.7 %
+nf_uart_tx          0    5     2152    1.2 %
+ipc0                0   24      504   10.8 %
+eye pictures: 2 of 2 in internal RAM. Tracker state: 2 x 18640 bytes
+heap: 57031 internal, 2050012 psram, largest internal block 31744
+reboot
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x4 (SPI_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1120
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xb2c
+load:0x403cb700,len:0x2d80
+entry 0x403c88a8
+I (5026) esp_psram: Found 2MB PSRAM device
+I (5027) esp_psram: Speed: 80MHz
+I (5028) cpu_start: Multicore app
+I (5034) esp_psram: SPI SRAM memory test OK
+I (5048) cpu_start: Pro cpu start user code
+I (5050) cpu_start: cpu freq: 240000000 Hz
+I (5050) app_init: Application information:
+I (5050) app_init: Project name:     near_far
+I (5050) app_init: App version:      0.1.0
+I (5050) app_init: Compile time:     Dec 27 2026 06:07:10
+I (5050) app_init: ELF file SHA256:  88b0fd6ad...
+I (5051) app_init: ESP-IDF:          v5.4.1
+I (5051) efuse_init: Min chip rev:     v0.0
+I (5051) efuse_init: Max chip rev:     v0.99 
+I (5051) efuse_init: Chip rev:         v0.2
+I (5051) heap_init: Initializing. RAM available for dynamic allocation:
+I (5052) heap_init: At 3FCA3918 len 00045DF8 (279 KiB): RAM
+I (5052) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (5052) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (5052) heap_init: At 600FE120 len 00001EC8 (7 KiB): RTCRAM
+I (5053) esp_psram: Adding pool of 2048K of PSRAM memory to heap allocator
+I (5057) spi_flash: detected chip: gd
+I (5057) spi_flash: flash io: dio
+I (5058) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (5060) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (5060) esp_core_dump_flash: Init core dump to flash
+I (5063) esp_core_dump_flash: Found partition 'coredump' @ 620000 65536 bytes
+I (5064) coexist: coex firmware version: e727207
+I (5065) coexist: coexist rom version e7ae62f
+I (5067) main_task: Started on CPU0
+I (5068) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (5079) main_task: Calling app_main()
+I (5080) main: NEAR FAR 0.1.0, esp32s3
+I (5080) main: last reset: software. This is an emulator: radio, ADC and I2C are not there
+I (5266) settings: schema 1, 1 of 47 settings changed, eye calibration no, optics calibration no
+I (5278) pins: CAMR_D0    16   CAMR_D1    17   CAMR_D2    11   CAMR_D3    21   CAMR_PCLK  15   
+I (5280) pins: CAMR_FVLD  18   CAMR_LVLD  10   CAMR_TRIG  14   CAML_D0    33   CAML_D1    34   
+I (5280) pins: CAML_D2    35   CAML_D3    36   CAML_PCLK  47   CAML_FVLD  40   CAML_LVLD  39   
+I (5280) pins: CAML_TRIG  41   CAM_MCLK   48   CAM_EN      3   SDA0       12   SCL0       13   
+I (5280) pins: SDA1       37   SCL1       38   TOF_LPN     8   TOF_INT     9   HALL_R     44   
+I (5280) pins: HALL_L     42   STCK_R      7   STCK_L      6   DIR_R      45   DIR_L      46   
+I (5280) pins: STBY        4   EN_FLT      5   IR_PWM      2   VBAT_SENSE  1   BTN         0   
+I (5280) pins: USB_DM     19   USB_DP     20   CHG_STAT   43   
+W (5449) cam: left eye: no camera (id 0x0000, ESP_ERR_INVALID_STATE)
+W (5572) cam: right eye: no camera (id 0x0000, ESP_ERR_INVALID_STATE)
+I (5587) main: up. 46 kB internal and 2005 kB PSRAM free. `help` lists the commands
+I (5590) main_task: Returned from app_main()
+E (5654) motor: driver fault 1
+W (6687) power: homing again, try 2 of 3
+E (6705) motor: driver fault 2
+E (6734) motor: driver fault 3, giving up until `motor clear`
+I (9587) test: ok    processor     ESP32-S3 rev 0.2, flash 8 MB                 
+I (9587) test: ok    psram         2048 kB                                      
+I (9587) test: ok    memory        51 kB internal free, 46 kB lowest            
+I (9587) test: ok    last reset    software                                     
+I (9587) test: ok    nibble packer both orders                                  
+I (9593) test: skip  battery       no ADC in the emulator                       
+I (9593) test: FAIL  i2c right     SDA LOW, SCL LOW                             pull-ups missing, J1 not seated, or a chip without power
+I (9597) test: FAIL  i2c left      SDA LOW, SCL LOW                             pull-ups missing, J1 not seated, or a chip without power
+I (9597) test: FAIL  camera right  no answer at 0x24 (id 0x0000)                tail seated? V28 and V15 up? MCLK at the module?
+I (9597) test: FAIL  camera left   no answer at 0x24 (id 0x0000)                tail seated? V28 and V15 up? MCLK at the module?
+I (9600) test: skip  ir interlock  needs a camera that sees the light           
+I (9600) test: FAIL  depth sensor  no answer at 0x29, 0.0 Hz, 0 of 64 zones     J1 seated? LPN high? V31 at the sensor?
+I (9600) test: FAIL  motor drivers FAULT, 3 faults                              EN/FAULT held low: short, wrong motor wiring, or no pull-up. `motor clear`
+I (9601) test: warn  slider right  not homed at +0.00 mm, hall sees magnet      `selftest full` homes and moves
+I (9601) test: warn  slider left   not homed at +0.00 mm, hall sees magnet      `selftest full` homes and moves
+I (9601) test: skip  bluetooth     off, 0 bonds                                 
+I (9620) test: warn  eye cal       missing, nominal eye in use                  `cal eye` with the glasses on
+I (9620) test: warn  optics cal    missing, design values in use                `lens mm`, then `cal far` and `cal near`
+I (9620) test: 6 failed
+get pd
+pd = 60 (50 to 76, default 63): distance between the pupils, mm
+
+######## 2. EMULATOR BUILD (CONFIG_NF_FAKE_SENSORS), pretend wearer. Clock: 4 ns per instruction
+$ qemu-system-xtensa -nographic -machine esp32s3 -m 2M -drive file=qemu_flash.bin,if=mtd,format=raw -drive file=qemu_efuse.bin,if=none,format=raw,id=efuse -global driver=nvram.esp32s3.efuse,property=drive,value=efuse -serial mon:stdio -no-reboot -icount shift=2,sleep=off
+Adding SPI flash device
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x4 (SPI_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1120
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xb2c
+load:0x403cb700,len:0x2d80
+entry 0x403c88a8
+I (300) esp_psram: Found 2MB PSRAM device
+I (300) esp_psram: Speed: 80MHz
+I (300) cpu_start: Multicore app
+I (339) esp_psram: SPI SRAM memory test OK
+I (358) cpu_start: Pro cpu start user code
+I (358) cpu_start: cpu freq: 240000000 Hz
+I (358) app_init: Application information:
+I (358) app_init: Project name:     near_far
+I (358) app_init: App version:      0.1.0
+I (358) app_init: Compile time:     Dec 27 2026 06:10:02
+I (358) app_init: ELF file SHA256:  130883286...
+I (358) app_init: ESP-IDF:          v5.4.1
+I (358) efuse_init: Min chip rev:     v0.0
+I (358) efuse_init: Max chip rev:     v0.99 
+I (358) efuse_init: Chip rev:         v0.2
+I (358) heap_init: Initializing. RAM available for dynamic allocation:
+I (358) heap_init: At 3FCA4010 len 00045700 (277 KiB): RAM
+I (358) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (358) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (358) heap_init: At 600FE120 len 00001EC8 (7 KiB): RTCRAM
+I (358) esp_psram: Adding pool of 2048K of PSRAM memory to heap allocator
+I (358) spi_flash: detected chip: gd
+I (358) spi_flash: flash io: dio
+I (358) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (358) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (358) esp_core_dump_flash: Init core dump to flash
+I (362) esp_core_dump_flash: Found partition 'coredump' @ 620000 65536 bytes
+I (362) coexist: coex firmware version: e727207
+I (362) coexist: coexist rom version e7ae62f
+I (362) main_task: Started on CPU0
+I (362) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (362) main_task: Calling app_main()
+I (362) main: NEAR FAR 0.1.0, esp32s3
+I (362) main: last reset: power on. This is an emulator: radio, ADC and I2C are not there
+W (362) main: FAKE SENSORS BUILD. The wearer is a simulation
+I (429) settings: schema 1, 0 of 47 settings changed, eye calibration no, optics calibration no
+I (432) pins: CAMR_D0    16   CAMR_D1    17   CAMR_D2    11   CAMR_D3    21   CAMR_PCLK  15   
+I (432) pins: CAMR_FVLD  18   CAMR_LVLD  10   CAMR_TRIG  14   CAML_D0    33   CAML_D1    34   
+I (432) pins: CAML_D2    35   CAML_D3    36   CAML_PCLK  47   CAML_FVLD  40   CAML_LVLD  39   
+I (432) pins: CAML_TRIG  41   CAM_MCLK   48   CAM_EN      3   SDA0       12   SCL0       13   
+I (432) pins: SDA1       37   SCL1       38   TOF_LPN     8   TOF_INT     9   HALL_R     44   
+I (433) pins: HALL_L     42   STCK_R      7   STCK_L      6   DIR_R      45   DIR_L      46   
+I (433) pins: STBY        4   EN_FLT      5   IR_PWM      2   VBAT_SENSE  1   BTN         0   
+I (433) pins: USB_DM     19   USB_DP     20   CHG_STAT   43   
+I (517) fake: the wearer looks at: wall, 4.00 m
+W (608) cam: left eye: no camera (id 0x0000, ESP_ERR_INVALID_STATE)
+W (728) cam: right eye: no camera (id 0x0000, ESP_ERR_INVALID_STATE)
+I (731) main: up. 41 kB internal and 1538 kB PSRAM free. `help` lists the commands
+I (731) main_task: Returned from app_main()
+I (1071) power: light interlock works: lit 62, dark 3, pin stuck high 3
+fake cal
+I (1084) eye: eye calibration, 5 looks. 1: look at a mark straight ahead, 3 m away or more
+I (4731) test: ok    processor     ESP32-S3 rev 0.2, flash 8 MB                 
+I (4731) test: ok    psram         2048 kB                                      
+I (4731) test: ok    memory        45 kB internal free, 41 kB lowest            
+I (4731) test: ok    last reset    power on                                     
+I (4731) test: ok    nibble packer both orders                                  
+I (4731) test: skip  battery       no ADC in the emulator                       
+I (4731) test: ok    camera right  122 frames, 0 short, 0 late, mean 73         
+I (4732) test: ok    camera left   118 frames, 0 short, 0 late, mean 63         
+I (4732) test: ok    ir interlock  lit 62, dark 3, pin stuck high 3             
+I (4732) test: ok    depth sensor  ranging, 15.2 Hz, 54 of 64 zones             
+I (4732) test: ok    motor drivers awake, 0 faults                              
+I (4732) test: warn  slider right  homing at -0.08 mm, hall clear               `selftest full` homes and moves
+I (4732) test: warn  slider left   homing at +0.46 mm, hall clear               `selftest full` homes and moves
+I (4732) test: skip  bluetooth     off, 0 bonds                                 
+I (4732) test: warn  eye cal       missing, nominal eye in use                  `cal eye` with the glasses on
+I (4732) test: warn  optics cal    missing, design values in use                `lens mm`, then `cal far` and `cal near`
+I (4733) test: all good
+I (6012) eye: point 1 of 5: 3079 mm, cell 3.5, 1.2
+I (6012) eye: next: hold a card, 6 cm or wider, at reading distance, straight ahead
+I (7592) eye: point 2 of 5: 400 mm, cell 3.5, 1.5
+I (7592) eye: next: the card low, where a book would be
+I (9374) eye: point 3 of 5: 605 mm, cell 3.5, 5.7
+I (9374) eye: next: the card to your left
+I (10953) eye: point 4 of 5: 606 mm, cell 6.4, 2.8
+I (10953) eye: next: the card to your right
+I (12551) eye: point 5 of 5: 597 mm, cell 0.6, 2.8
+I (12604) fake: the wearer looks at: monitor, 0.70 m
+I (13452) eye: eye calibration stored: 0.64 deg, 0.01 D rms
+solved: 0.64 deg, 0.01 D rms
+fake phone
+phone
+hall watch 3
+I (13493) hall: right MAGNET   left MAGNET
+I (14563) hall: right clear    left MAGNET
+I (14583) hall: right clear    left clear 
+2 changes
+cam grab r
+.................................::::---==+++*******+++++=======
+................................:::---==++*********+++++========
+...............................:::--==++**********+++++========-
+.............................:::--==++**********+++++=======----
+............................:::--==++*********+++++=======------
+..........................::::--=+++*****#****++++=======-------
+.........................:::---==++*#####***++++====------------
+........................:::---==+*##***++++======------::::-----
+.......................::::--==****+++=====--------:::::::::::--
+......................:::::--=+++======---------::::::::::::::::
+.....................:::::.:======---------:::::::::::::::::....
+....................::::::.:---------:::::::::::::::::::::......
+...................::::::..-----::::::::::::::::::::::..........
+...................:::::..::::::::::::::::::::::................
+..................::::::...::::::::::......:....................
+..................:::::.  ......................................
+.................::::::  .:.....................................
+.................:::::.  ::.....................................
+.................::::.  .:::....................................
+.................::::. .:::::...................................
+.................:::. .:::::::..................................
+.................::....:::::::::................................
+.................::...::::::::::::............................::
+.................:...::::::::::::::::......................:::::
+right: 511 frames, mean 77, exposure 38 lines, gain 1x
+tof once
+mm, as the wearer sees it: up is up, right is right. ~ = half sure, nearest target first
+ 2496  2532  2487  2528  2423  2461  2466  2547 
+ 2441  2476  2553  2491  2447  2499  2458  2480 
+ 2524  2494  2414  2518  2422  2431  2417  2422 
+ 2504  2461  2580  2439  2535  2507  2489  2571 
+ 2509  2611  2508  2421  2459  2474  2378  2436 
+ 2578  2476  2452   353   350  2448  2541  2487 
+ 2472  2449  2480   354   335  2493  2589  2427 
+ 2454  2542  2517   350~  352~ 2407  2580  2453 
+ranging, 15.2 Hz, 241 frames, 0 errors, 0 without INT, firmware upload 0 ms
+status
+active, lens auto, battery 0.00 V (unknown), up 17 s
+eyes    fixation, 60 of 60 frames/s used, tracked 418 / 421, 3.6 + 0.7 ms per frame
+gaze    -0.0, -20.2 deg, cell 3.5, 5.2, vergence 2.83 D
+demand  2.79 D from both (depth 2.74 D), bias +0.00 D
+focus   hold, 2.50 D, 6 moves, photon to command 19.2 ms
+lens    right +3.00 mm, left +3.00 mm
+depth   15.2 Hz, 64 zones, 0 errors
+light   armed at 25 %, interlock proven
+step isr 4.4 us max
+fake wall
+wall
+hall watch 3
+I (16755) hall: right clear    left clear 
+I (18648) hall: right MAGNET   left MAGNET
+1 changes
+status
+active, lens auto, battery 0.00 V (unknown), up 20 s
+eyes    fixation, 60 of 60 frames/s used, tracked 511 / 513, 2.7 + 0.8 ms per frame
+gaze    -0.0, +0.5 deg, cell 3.5, 1.2, vergence 0.22 D
+demand  0.07 D from vergence (depth 0.00 D), bias +0.00 D
+focus   hold, 0.07 D, 7 moves, photon to command 21.8 ms
+lens    right +0.08 mm, left +0.08 mm
+depth   15.2 Hz, 0 zones, 0 errors
+light   armed at 25 %, interlock proven
+step isr 4.6 us max
+fake monitor
+monitor
+hall watch 3
+I (19844) hall: right MAGNET   left MAGNET
+I (21034) hall: right clear    left clear 
+1 changes
+status
+active, lens auto, battery 0.00 V (unknown), up 23 s
+eyes    fixation, 60 of 60 frames/s used, tracked 599 / 602, 2.6 + 0.8 ms per frame
+gaze    +0.0, -7.2 deg, cell 3.5, 2.7, vergence 1.45 D
+demand  1.43 D from both (depth 1.42 D), bias +0.00 D
+focus   hold, 1.43 D, 8 moves, photon to command 21.8 ms
+lens    right +1.72 mm, left +1.72 mm
+depth   15.2 Hz, 64 zones, 0 errors
+light   armed at 25 %, interlock proven
+step isr 4.6 us max
+fake unplug l
+monitor
+hall watch 3
+I (22928) hall: right clear    left clear 
+0 changes
+status
+active, lens auto, battery 0.00 V (unknown), up 26 s
+eyes    fixation, 52 of 60 frames/s used, tracked 601 / 744, 2.5 + 0.8 ms per frame
+gaze    +2.0, -7.2 deg, cell 3.9, 2.5, vergence 1.45 D
+demand  1.41 D from depth (depth 1.41 D), bias +0.00 D
+focus   hold, 1.43 D, 8 moves, photon to command 21.8 ms
+lens    right +1.72 mm, left +1.72 mm
+depth   15.2 Hz, 64 zones, 0 errors
+light   armed at 25 %, interlock proven
+step isr 4.6 us max
+fake unplug none
+monitor
+mode far
+ok
+hall watch 1
+I (26034) hall: right clear    left clear 
+I (26634) hall: right MAGNET   left MAGNET
+1 changes
+lens 1.25
+right +1.500 mm, left +1.500 mm
+mode auto
+ok
+ir duty 90
+error: 5 to 60
+fake irstuck on
+monitor
+ir interlock
+E (28376) ir: illumination off, fault 1
+I (28376) power: light interlock FAILED: lit 67, dark 4, pin stuck high 67
+error: FAILED, do not wear. Picture lit 67, dark 4, pin stuck high 67
+ir on
+error: refused: a fault is latched. `ir clear` after finding out why
+fake irstuck off
+monitor
+ir clear
+on while a camera exposes, duty 25 %, fault 0
+ir interlock
+I (28700) power: light interlock works: lit 67, dark 4, pin stuck high 4
+works. Picture lit 67, dark 4, pin stuck high 4
+bench
+unpack a frame       1485.2 us  61 chunks, spread over the 15.6 ms of the frame
+track the eye        2310.1 us  once per frame, following
+find the eye         3631.6 us  after a blink or a jump
+gaze                  695.9 us  eye model, slip, blink and saccade
+fusion and focus        0.9 us  
+brightness             10.3 us  
+one step tick           0.2 us  one axis moving, 20 kHz while the lens moves
+together 4.5 ms of the 16.6 ms between frames. EMULATOR: meaningless, except under -icount shift=2, where 1 us is 250 instructions
+selftest full
+I (29250) power: light interlock works: lit 109, dark 6, pin stuck high 6
+ok    processor     ESP32-S3 rev 0.2, flash 8 MB                 
+ok    psram         2048 kB                                      
+ok    memory        50 kB internal free, 35 kB lowest            
+ok    last reset    power on                                     
+ok    nibble packer both orders                                  
+skip  battery       no ADC in the emulator                       
+ok    camera right  978 frames, 0 short, 0 late, mean 72         
+ok    camera left   668 frames, 0 short, 6 late, mean 145        
+ok    ir interlock  lit 109, dark 6, pin stuck high 6            
+ok    depth sensor  ranging, 15.2 Hz, 63 of 64 zones             
+ok    motor drivers awake, 0 faults                              
+ok    slider right  homed at +1.72 mm, hall clear                
+ok    slider left   homed at +1.72 mm, hall clear                
+ok    steps kept    right clear of hall, left clear of hall      
+skip  bluetooth     off, 0 bonds                                 
+ok    eye cal       0.64 deg, 0.01 D                             
+warn  optics cal    missing, design values in use                `lens mm`, then `cal far` and `cal near`
+all good
+tasks
+task             core prio  stack left  cpu
+nf_eye              1   15     3880   22.6 %
+nf_cmd              0    6     3188    0.8 %
+nf_uart_rx          0    4     1340    0.0 %
+IDLE0               0    0      812   96.0 %
+IDLE1               1    0      756   36.9 %
+nf_fake             0    3      824    0.2 %
+nf_cam              1   22     2044   37.9 %
+nf_tof              0   12     3024    0.1 %
+nf_sys              0    5     2480    0.1 %
+nf_motor            0   18     2276    0.3 %
+nf_usb_tx           0    8     2240    0.0 %
+nf_usb_rx           0    9     1556    0.0 %
+ipc1                1   10      440    2.2 %
+ipc0                0   24      496    2.1 %
+nf_uart_tx          0    5     2240    0.1 %
+esp_timer           0   22     3312    0.0 %
+eye pictures: 2 of 2 in internal RAM. Tracker state: 2 x 18640 bytes
+heap: 51215 internal, 1572068 psram, largest internal block 31744
+set idle.s 3
+idle.s = 3, `save` keeps it
+fake closed
+closed
+hall watch 9
+I (37091) hall: right clear    left clear 
+I (39181) hall: right MAGNET   left clear 
+I (39211) hall: right MAGNET   left MAGNET
+I (40610) power: idle: no eyes
+2 changes
+status
+idle, lens auto, battery 0.00 V (unknown), up 46 s
+eyes    lost, 0 of 0 frames/s used, tracked 854 / 1087, 12.6 + 0.0 ms per frame
+gaze    +0.0, -7.2 deg, cell 3.5, 2.7, vergence 1.45 D
+demand  1.40 D from hold (depth 1.38 D), bias +0.00 D
+focus   safe, 0.00 D, 9 moves, photon to command 32.9 ms
+lens    right -0.00 mm, left -0.00 mm
+depth   3.1 Hz, 64 zones, 0 errors
+light   off at 25 %, interlock proven
+step isr 4.6 us max
+motor
+drivers standby, 0 faults
+right homed, -0.002 mm, 130664 steps since start, hall sees magnet
+left  homed, -0.001 mm, 140546 steps since start, hall sees magnet
+fake phone
+phone
+hall watch 4
+I (46388) hall: right MAGNET   left MAGNET
+I (46814) power: active: eyes
+I (47918) hall: right MAGNET   left clear 
+I (47948) hall: right clear    left clear 
+2 changes
+status
+active, lens auto, battery 0.00 V (unknown), up 50 s
+eyes    fixation, 60 of 60 frames/s used, tracked 958 / 1191, 3.8 + 0.7 ms per frame
+gaze    -0.0, -20.1 deg, cell 3.5, 5.2, vergence 2.87 D
+demand  2.81 D from both (depth 2.74 D), bias +0.00 D
+focus   hold, 2.50 D, 10 moves, photon to command 19.6 ms
+lens    right +3.00 mm, left +3.00 mm
+depth   15.2 Hz, 62 zones, 0 errors
+light   armed at 25 %, interlock proven
+step isr 4.6 us max
+motor
+drivers coils off, 0 faults
+right homed, +3.000 mm, 150262 steps since start, hall clear
+left  homed, +3.000 mm, 160134 steps since start, hall clear
+
+######## 3. EMULATOR BUILD, binary protocol, decoded with the client printed in docs/protocol.md
+ok    every reply arrived, all positive  6 replies, `get` is 685 characters
+ok    telemetry decodes  61 messages of 50 bytes
+ok    demand on the phone, 0.35 m = 2.86 D  last ten: 2.79 2.82 2.82 2.81 2.81 2.82 2.82 2.81 2.81 2.78
+ok    both eyes tracked  (the light flag stays 0 here: QEMU's RMT never finishes a looped burst)
+ok    depth grids  32 grids, nearest 350 mm
+ok    left eye picture complete  80 x 60, tracked True, 2 glints, pupil at 117.4, 100.2
+ok    right eye picture complete  80 x 60, tracked True, 2 glints, pupil at 201.5, 100.2
+ok    no frame lost or damaged after the switch to frames  0 gaps in the sequence, 157173 bytes, types {1: 61, 2: 100, 3: 32, 6: 6}
+ok    commands are answered whole while pictures stream  8 of 8 `help` texts of 1315 characters
+
+######## 4. EMULATOR BUILD, faults to order. Names as in docs/reviews/firmware_review.md
+ok    H1 after homing the lens goes to where the eyes already look  [(3.0, 3.0)]
+ok    C1 one click while reading: the lens ends at far, not where the nod began  [(0.0, 0.0)]
+ok    H1 the second click gives the lens back to the eyes at once  [(3.0, 3.0)]
+ok    H1 the same after `lens`  [(3.0, 3.0)]
+ok    H4 three resets in a row start safe mode  [lens was at 3.0 mm]
+ok    H4 the depth sensor is told to stop  [W (513) power: depth sensor: stopped]
+ok    H4 both lenses are homed, one after the other, and parked at far  [W (13607) power: lenses: right at far, left at far]
+ok    H4 and stay there  [(-0.0, -0.0)]
+ok    H4 no light  [light   off at 20 %, interlock not proven]
+ok    H4 no cameras, and the eye task survives without them  [0.0 frames/s, period 0 us, phase +0 us, 0 skipped, 0 resyncs, 0 restarts for one eye]
+ok    H4 a click does nothing, nothing crashes  [(-0.0, -0.0)]
+ok    H4 `active` restarts instead of waking glasses without cameras  [starting afresh]
+ok    H4 a second start in safe mode does not try again: last try ended in a reset  [04) power: lenses: the last try ended in a reset, left alone]
+ok    H4 a second start in safe mode does not try again: done after the reset before  [W (504) power: lenses: done after the reset before]
+ok    H6 one eye that went silent comes back by a restart  [1 restart, 30 pictures in the next second]
+ok    H9 a calibration without eyes ends by itself  [W (30681) power: eye calibration given up]
+ok    H9 and the glasses idle afterwards  []
+ok    H9 with the lens at far  [(-0.0, -0.0)]
+ok    M1 two light tests at once do not condemn good hardware  [race: 1 and 1, light armed]
+ok    M5 2 mm of lost steps at far are noticed and homed away  [(0.0, 0.0) then right homed, +0.000 mm, 47400 steps since start, hall sees m]
+ok    M6 a slow slider (0.19 mm/s) reaches far before standby  [(3.0, 3.0) then (-0.0, -0.0)]
+ok    M7 a short dip of EN/FAULT during a move is seen  [drivers coils on, 0 faults then driver fault]
+ok    M7 the slider homes again and the lens goes back to the phone  [(3.0, 3.0)]
+ok    M7 our own release of the line, coils off, does not count  [drivers coils off, 1 faults]
+ok    M9 the list's rule returns to far without eyes too, long before idling  [(3.0, 3.0) then (0.01, 0.01)]
+ok    H5 `cam tune` finds the nibble order while the tracker runs  [high nibble first, PCLK as is, margin 18.8. `save` keeps it]
+ok    M13 and in idle, where a look at the eyes used to start the cameras in between  [3 of 3]
+ok    M13 the cameras are off again afterwards  [0.0 frames/s, period 0 us, phase +0 us, 67 skipped, 0 resync]
+ok    M3 idle glasses wake when eyes appear  []
+ok    M14 `hold` outlives a `cam grab`  [active, lens auto, battery 0.00 V (unknown), up 9 s]
+ok    M14 and `hold off` ends it  []
+ok    focus.snap is two eye pictures  [focus.snap = 32 (0 to 500, default 32): ms a new distance mu]
+ok    L9 a speed that the step timer cannot make is reported  [limited to 1225 full steps/s by 1/16 steps]
+33 of 33 checks passed
+
+######## 5. HOST: nf_core and the exposure loop, then ST's driver and the hall switch
+ellipse
+  exact 0.0000 px, 0.2 px noise 0.053 px, a third behind a lid 0.141 px (395 of 400)
+  ok, 0.0 s
+tracker
+  12 golden pictures: pupil 0.25 px rms, glint 0.07 px rms
+  ok, 0.7 s
+orientation
+  ok, 2.7 s
+calibration
+  20 wearers: vergence 0.023 D rms, with 1.1 mm slip 0.031 D, slip found to 0.02 mm
+  ok, 0.4 s
+gaze events
+  ok, 0.0 s
+fusion
+  ok, 0.0 s
+focus
+  2.5 D step: ours commands it after 50 ms, in one move. EMA 0.25 + deadband + dwell: first 200 ms, last of 2 moves 467 ms, ends at 2.46 D
+  ok, 0.0 s
+rules
+  ok, 0.0 s
+exposure
+  exposure from 8 lines: up to 3 changes, peak 61. Without waiting for the sensor 14 and 205
+  exposure from 160 lines: up to 4 changes, peak 0. Without waiting for the sensor 12 and 0
+  ok, 0.0 s
+axis
+  ok, 0.9 s
+protocol
+  ok, 0.3 s
+22259 checks, 0 failed
+ok    H7 init of a mute sensor ends in an error, after s  [22.221]
+ok    H7 and so does stopping it, after s  [5.01]
+ok    H7 and sending it to sleep, after s  [0]
+ok    H7 init with a broken bus ends in an error, after s  [22.221]
+ok    H7 and so does stopping it, after s  [5.01]
+ok    H7 and sending it to sleep, after s  [0]
+ok    H4 our stop writes what ST's writes  [6]
+ok    H4 the sensor has stopped and sleeps, on the page the driver expects  [30]
+ok    H4 something else on the bus is left alone, in ms  [0]
+ok    H4 a missing sensor costs no time, in ms  [0]
+10 of 10 checks passed
+ok    C2 hall.r 1.1, hall.l 1.1 mm: the CAD puts the switch at 1.10 (0.85 to 1.39), release at 1.39

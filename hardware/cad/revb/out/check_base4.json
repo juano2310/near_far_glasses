@@ -1,0 +1,217 @@
+{
+ "closed": {
+  "front": true,
+  "rear_plate": true,
+  "nose_piece_L": true,
+  "camera_pod_L": true,
+  "temple_shell_L": true,
+  "temple_lid_L": true,
+  "ear_tip_L": true,
+  "nose_piece_R": true,
+  "camera_pod_R": true,
+  "temple_shell_R": true,
+  "temple_lid_R": true,
+  "ear_tip_R": true
+ },
+ "bodies": {
+  "pin_L": 2,
+  "pin_R": 2
+ },
+ "overlaps_mm3": {},
+ "lens": {
+  "box_A_B": [
+   50.7,
+   36.0
+  ],
+  "between_lenses": 18.2,
+  "area_mm2": 1529,
+  "radius_from_middle": [
+   20.5,
+   29.7
+  ],
+  "edge_thickness_strongest_meridian": [
+   2.24,
+   3.1
+  ],
+  "edge_thickness_mean": [
+   2.05,
+   2.69
+  ],
+  "front_lip_thickness": [
+   1.85,
+   3.62
+  ],
+  "cell_to_lens_gap_min": 0.31,
+  "ring_wall_above_lip": [
+   0.08,
+   2.71
+  ],
+  "optical_centre_from_lens_bottom": 17.0,
+  "decentration_in": 5.0,
+  "front_radius": 132.5
+ },
+ "near_points": {
+  "phone 35 cm, 20 deg down": {
+   "point": [
+    26.8,
+    -11.5
+   ],
+   "to_edge_of_clear_opening": 6.9,
+   "to_active_zone_edge": 8.5
+  },
+  "laptop 60 cm, 10 deg down": {
+   "point": [
+    27.9,
+    -5.6
+   ],
+   "to_edge_of_clear_opening": 11.9,
+   "to_active_zone_edge": 14.3
+  },
+  "book 30 cm, 30 deg down": {
+   "point": [
+    26.4,
+    -18.2
+   ],
+   "to_edge_of_clear_opening": 0.9,
+   "to_active_zone_edge": 1.7
+  }
+ },
+ "clear_opening": [
+  47.0,
+  32.3
+ ],
+ "fit": {
+  "average head": {
+   "front": {
+    "overlap": 0.0,
+    "gap": 3.3
+   },
+   "rear_plate": {
+    "overlap": 0.0,
+    "gap": 5.78
+   },
+   "nose_piece_L": {
+    "overlap": 0.0,
+    "gap": 0.76
+   },
+   "nose_pad_L": {
+    "overlap": 0.42,
+    "gap": 0.0
+   },
+   "camera_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "camera_pod_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "nose_piece_R": {
+    "overlap": 0.0,
+    "gap": 0.77
+   },
+   "nose_pad_R": {
+    "overlap": 0.35,
+    "gap": 0.0
+   },
+   "camera_R": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "camera_pod_R": {
+    "overlap": 0.0,
+    "gap": 12.0
+   }
+  },
+  "nose 3 mm further forward, nose piece L": {
+   "front": {
+    "overlap": 0.0,
+    "gap": 1.63
+   },
+   "rear_plate": {
+    "overlap": 0.0,
+    "gap": 2.82
+   },
+   "nose_piece_L": {
+    "overlap": 0.0,
+    "gap": 0.92
+   },
+   "nose_pad_L": {
+    "overlap": 0.0,
+    "gap": 0.12
+   },
+   "camera_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "camera_pod_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "nose_piece_R": {
+    "overlap": 0.0,
+    "gap": 0.92
+   },
+   "nose_pad_R": {
+    "overlap": 0.0,
+    "gap": 0.12
+   },
+   "camera_R": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "camera_pod_R": {
+    "overlap": 0.0,
+    "gap": 12.0
+   }
+  }
+ },
+ "camera": {
+  "entrance_pupil": [
+   56.0,
+   -8.3,
+   9.3
+  ],
+  "angle_off_eye_axis_deg": 65.1,
+  "distance_to_iris": 30.0,
+  "rays_blocked": []
+ },
+ "same_as_simulator": true,
+ "size": {
+  "front_w_h_d": [
+   140.0,
+   44.8,
+   12.3
+  ],
+  "front_depth_without_lugs": 7.8,
+  "overall": [
+   159.7,
+   53.4,
+   128.0
+  ]
+ },
+ "mass_g": {
+  "front": 9.99,
+  "rear_plate": 2.01,
+  "port_window": 0.05,
+  "lens_L": 3.42,
+  "cell_L": 4.83,
+  "nose_piece_L": 0.59,
+  "nose_pad_L": 0.14,
+  "camera_pod_L": 0.51,
+  "pin_L": 0.11,
+  "temple_shell_L": 3.02,
+  "temple_lid_L": 1.32,
+  "ear_tip_L": 2.17,
+  "lens_R": 3.42,
+  "cell_R": 4.83,
+  "nose_piece_R": 0.59,
+  "nose_pad_R": 0.14,
+  "camera_pod_R": 0.51,
+  "pin_R": 0.11,
+  "temple_shell_R": 3.09,
+  "temple_lid_R": 1.32,
+  "ear_tip_R": 2.17
+ },
+ "mass_printed_and_optics_g": 44.3
+}

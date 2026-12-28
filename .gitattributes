@@ -1,0 +1,17 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.stl binary
+*.3mf binary
+*.bin binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.woff2 binary
+*.step -diff
+*.stp -diff
+# order files stay byte for byte as they were checked
+hardware/**/fab/** -text

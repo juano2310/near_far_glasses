@@ -1,0 +1,14 @@
+ERC report (2026-12-27T07:36:40-0500, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /MCU, RF, USB/
+
+***** Sheet /Power/
+
+***** Sheet /Motion/
+
+***** Sheet /Front interface/
+
+ ** ERC messages: 0  Errors 0  Warnings 0

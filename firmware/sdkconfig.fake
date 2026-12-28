@@ -1,0 +1,2 @@
+# On top of sdkconfig.defaults: the build that runs in QEMU with a pretend wearer
+CONFIG_NF_FAKE_SENSORS=y

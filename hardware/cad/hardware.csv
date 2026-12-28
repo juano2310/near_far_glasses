@@ -1,0 +1,28 @@
+item,size,standard_or_source,quantity,where,remark
+Countersunk screw M1.6 x 6,"M1.6 x 6, head 3.0 mm","ISO 7046 / DIN 965, black steel",3,"bezel to body: bridge (1), beside the nose pads (2)",from the eye side into the plastic bosses of the bezel
+Countersunk screw M1.6 x 8,M1.6 x 8,"ISO 7046 / DIN 965, black steel",2,camera mounts,goes through the body into the bezel and holds all three
+Countersunk screw M1.6 x 5,M1.6 x 5,"ISO 7046 / DIN 965, black steel",2,temple lids,also locks the ear tips
+Countersunk screw M1.6 x 4,M1.6 x 4,"ISO 7046 / DIN 965, black steel",4,temple keys,1.7 mm of thread in the shell; the tongue is glued as well
+Countersunk screw M1.6 x 6 (dock),M1.6 x 6,"ISO 7046 / DIN 965, black steel",4,"dock cover (2), latch (2)",
+"Guide rod, upper","1.0 x 40 mm, +0 / -0.2, h6 or better, ends deburred",stainless rod 1.4301 or music wire,2,front,"cut from stock, polish with 2000 grit"
+"Guide rod, lower","1.0 x 14 mm, +0 / -0.2",same stock,2,front,cut the phantom pins (2 x 12 mm) from the same rod
+Compression spring,"wire 0.2, outside 2.0, free length 13 mm (cut from 15 or 20)","stainless, about 0.2 N/mm",2,"on the upper rod, nose side","only with a geared slider: takes out screw backlash, pushes to far (0.2 to 0.9 N). Leave it out with a gearless slider, which would stall near +3 mm; firmware setting mot.backl does the job then"
+Disc magnet,"2 x 1 mm, N52, axial",,2,carriage arm,either pole forward: the Hall sensor is omnipolar
+Planetary slider,"5 mm motor, 8 mm stroke, 30.4 to 30.9 mm long, 3.5 g","commodity part, measure first",2,brow,"a gearless 5 mm slider fits the same tray if it is not longer than 31.2 mm: 0.5 mm pitch only, and without the spring"
+Alvarez plate,optic/alvarez_plate_A.step or _B.step,diamond-turned PMMA,4,front,"one part, used four times"
+Cover window,"lens/cover_window_L.dxf and _R.dxf, 1.0 mm","clear cast PMMA, laser cut",2,bezel,gloss black border UV printed on the inner face: lens/border_*.svg; AR-coated PMMA as an option
+IR-pass filter 850 nm,"5.0 x 5.0 mm, 0.5 to 0.8 mm thick",cut from acrylic or film,2,camera mount,
+LiPo cell 501235,"5.0 x 12 x 35 mm, about 200 mAh, protected",,2,temples,match the voltages before the first connection
+HM01B0-MNA-00FT870,camera module,Himax,2,camera mounts,peel the Poron pad off the back
+Foam tape,"0.5 mm, 3 mm wide",,1,"behind the camera heads, beside the cells",about 100 mm
+Double-sided tape,0.05 to 0.1 mm,tesa 4972 or similar,1,"slider trays, flex, tilted ToF seat",about 200 mm
+UV adhesive for PMMA,"low shrink, medium viscosity, softens at 80 C or in isopropanol",,1,"plates in body and carriage, rod ends","5 dots per plate, one per rod seat. One that can be released, for the first unit: the flex lies under the rear plates"
+Two-part epoxy,30 minute,,1,"slider tab in the adapter, temple keys, magnets",5 minute epoxy is shorter than the alignment of the lens
+"Silicone, neutral cure",,,1,leads of the cells,"strain relief, one dot per solder joint"
+Protection film,"clear PET, 0.1 mm, cut to 33 x 23 mm, rounded",screen protector film,2,"flat face of the rear plate, inside the opening of the body",holds splinters: the plate stands 14 mm from the eye
+Clear UV resin,,,1,LED windows,"one drop each, flush"
+Glass cabochon,"round, flat back, clear, 14 mm, 4.9 mm high (7.45 mm dome radius)",craft supply,3,"phantom (2), bench rig (1)",a human cornea has about 7.8 mm
+Paper iris,"13 mm disc, dark grey, with a 4 mm black pupil",laser print,3,behind the cabochons,
+"IR LED VSMY1850X01, loose","0805, 850 nm",Vishay,2,bench rig,besides the four on the flex
+"Resistor 220 ohm, wired",0.1 W or more,,2,bench rig,one per LED
+Thin wire,0.1 mm2 or enamelled 0.2 mm,,1,"bench rig, cells",about 1 m

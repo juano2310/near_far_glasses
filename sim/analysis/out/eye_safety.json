@@ -1,0 +1,66 @@
+{
+ "rows": [
+  {
+   "name": "Normal: 50 % duty, typical LED, real distance",
+   "E": 0.5667785390245015,
+   "mw": 0.05667785390245015,
+   "margin": 176.43575596936472,
+   "L": 773.681247722885,
+   "Llim": 288000.0,
+   "note": "both LEDs, 24 mm, 59 deg off axis"
+  },
+  {
+   "name": "PWM stuck at 100 %, typical LED, real distance",
+   "E": 1.133557078049003,
+   "mw": 0.1133557078049003,
+   "margin": 88.21787798468236,
+   "L": 1547.36249544577,
+   "Llim": 288000.0,
+   "note": "one firmware fault"
+  },
+  {
+   "name": "Worst healthy: 100 %, brightest LED, 15 mm on axis",
+   "E": 10.521338779710002,
+   "mw": 1.052133877971,
+   "margin": 9.504493876087915,
+   "L": 3021.298514897823,
+   "Llim": 180000.0,
+   "note": "both LEDs, coldest day, brightest bin"
+  },
+  {
+   "name": "One LED resistor shorted, real distance",
+   "E": 15.33036780956082,
+   "mw": 1.5330367809560819,
+   "margin": 6.52300070306433,
+   "L": 43125.00162073563,
+   "Llim": 288000.0,
+   "note": "R_COM fitted, 100 % duty, brightest LED"
+  },
+  {
+   "name": "One LED resistor shorted, 15 mm on axis",
+   "E": 76.39397551954669,
+   "mw": 7.639397551954668,
+   "margin": 1.3090037443386267,
+   "L": 43125.00162073563,
+   "Llim": 180000.0,
+   "note": "same, at the bound for distance"
+  },
+  {
+   "name": "The same without R_COM",
+   "E": 354.31104483333326,
+   "mw": 35.43110448333333,
+   "margin": 0.28223788520913784,
+   "L": 203487.30441628292,
+   "Llim": 180000.0,
+   "note": "why R_COM is there. The LED would burn out in seconds"
+  }
+ ],
+ "lampA": [
+  23.97206707816412,
+  1.0222583936442027
+ ],
+ "lampB": [
+  23.50531854708632,
+  1.0100781530432181
+ ]
+}

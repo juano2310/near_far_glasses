@@ -1,0 +1,9 @@
+stage                        instructions ESTIMATE, ms at 240 MHz
+tracker, same place                617340                  5.350
+tracker, eye has moved             832999                  7.219
+tracker, lid closed               1195545                 10.361
+gaze and slip                       60928                  0.528
+fusion and focus                     6530                  0.057
+Axis::tick()                           64                  0.001
+five-look calibration, once       40692795                352.671
+RAM: tracker 18640 bytes per eye, gaze 392, fusion 296, focus 120, axis 160 each, calibration 156

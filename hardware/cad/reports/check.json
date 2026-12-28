@@ -1,0 +1,3010 @@
+{
+ "params": {
+  "pd": 63.0,
+  "plate": [
+   21.5,
+   14.8,
+   2.4
+  ]
+ },
+ "interference": [],
+ "wanted": [
+  [
+   "flex_bend_L",
+   "flex_tail_left_L",
+   0.08,
+   "one part"
+  ],
+  [
+   "front_bezel",
+   "screw_bezel_0",
+   2.27,
+   "screw threads cut their own hole"
+  ],
+  [
+   "front_bezel",
+   "screw_bezel_1_L",
+   2.27,
+   "screw threads cut their own hole"
+  ],
+  [
+   "front_bezel",
+   "screw_camera_L",
+   2.47,
+   "screw threads cut their own hole"
+  ],
+  [
+   "temple_left_shell_L",
+   "screw_key_0_L",
+   1.03,
+   "screw threads cut their own hole"
+  ],
+  [
+   "temple_left_shell_L",
+   "screw_key_1_L",
+   1.03,
+   "screw threads cut their own hole"
+  ],
+  [
+   "temple_left_shell_L",
+   "screw_lid_L",
+   2.26,
+   "screw threads cut their own hole"
+  ]
+ ],
+ "gaps": [
+  [
+   0.0,
+   "carriage_L",
+   "plate_front_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "camera_mount_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "front_bezel",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "plate_rear_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "temple_key_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "temple_left_shell_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "front_body",
+   "temple_right_shell_R",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "led_a_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.0,
+   "led_b_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.009,
+   "front_body",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.01,
+   "flex_camera_flap_L",
+   "flex_camera_stiffener_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.01,
+   "flex_camera_flap_L",
+   "flex_flap_parts_left_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.01,
+   "flex_camera_flap_L",
+   "flex_flap_parts_right_on_the_left",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.01,
+   "flex_flat_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.01,
+   "flex_flat_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.01,
+   "flex_tail_left_L",
+   "flex_tail_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.01,
+   "flex_tail_right_R",
+   "flex_tail_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.01,
+   "tof_stiffener",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "camera_L",
+   "ir_filter_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.02,
+   "carriage_L",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "front_body",
+   "rod_lower_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "front_body",
+   "rod_upper_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "front_body",
+   "tof_stiffener",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "hall_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "temple_left_shell_L",
+   "temple_left_lid_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "temple_right_shell_R",
+   "temple_right_lid_R",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "tof",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.03,
+   "carriage_L",
+   "rod_lower_L",
+   "travel +3.30"
+  ],
+  [
+   0.03,
+   "carriage_L",
+   "rod_upper_L",
+   "travel +3.30"
+  ],
+  [
+   0.03,
+   "temple_right_shell_R",
+   "core_R",
+   "travel -0.30"
+  ],
+  [
+   0.048,
+   "slider_tray_L",
+   "slider_L",
+   "travel -0.30"
+  ],
+  [
+   0.049,
+   "carriage_L",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   0.05,
+   "carriage_L",
+   "slider_adapter_L",
+   "travel +2.50"
+  ],
+  [
+   0.05,
+   "front_bezel",
+   "temple_key_L",
+   "travel -0.30"
+  ],
+  [
+   0.05,
+   "temple_right_lid_R",
+   "core_R",
+   "travel -0.30"
+  ],
+  [
+   0.063,
+   "front_body",
+   "flex_bend_L",
+   "travel -0.30"
+  ],
+  [
+   0.07,
+   "temple_left_lid_L",
+   "flex_tail_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.07,
+   "temple_right_lid_R",
+   "flex_tail_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.08,
+   "temple_key_L",
+   "temple_left_shell_L",
+   "travel -0.30"
+  ],
+  [
+   0.1,
+   "front_bezel",
+   "slider_L",
+   "travel -0.30"
+  ],
+  [
+   0.1,
+   "slider_tray_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.101,
+   "front_body",
+   "ir_filter_L",
+   "camera trim -3 deg"
+  ],
+  [
+   0.112,
+   "slider_adapter_L",
+   "slider_L",
+   "travel +3.30"
+  ],
+  [
+   0.12,
+   "camera_mount_L",
+   "camera_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.12,
+   "camera_mount_L",
+   "ir_filter_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.13,
+   "camera_mount_L",
+   "flex_camera_stiffener_L",
+   "camera trim +3 deg"
+  ],
+  [
+   0.13,
+   "front_body",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.13,
+   "front_body",
+   "flex_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.13,
+   "front_body",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.13,
+   "tof_stiffener",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.13,
+   "tof_stiffener",
+   "flex_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.13,
+   "tof_stiffener",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.14,
+   "flex_camera_stiffener_L",
+   "flex_flap_parts_right_on_the_left",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.14,
+   "flex_flap_parts_left_L",
+   "flex_camera_stiffener_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.14,
+   "front_body",
+   "hall_L",
+   "travel -0.30"
+  ],
+  [
+   0.14,
+   "tof",
+   "tof_stiffener",
+   "travel -0.30"
+  ],
+  [
+   0.15,
+   "front_body",
+   "flex_tail_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.15,
+   "front_body",
+   "flex_tail_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.15,
+   "front_body",
+   "slider_tray_L",
+   "travel -0.30"
+  ],
+  [
+   0.17,
+   "camera_L",
+   "flex_camera_stiffener_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.17,
+   "plate_rear_L",
+   "camera_L",
+   "camera trim -3 deg"
+  ],
+  [
+   0.177,
+   "front_body",
+   "carriage_L",
+   "travel +2.50"
+  ],
+  [
+   0.196,
+   "front_body",
+   "flex_camera_stiffener_L",
+   "camera trim -3 deg"
+  ],
+  [
+   0.2,
+   "front_bezel",
+   "spring_L",
+   "travel +3.30"
+  ],
+  [
+   0.2,
+   "temple_left_shell_L",
+   "cell_L",
+   "travel -0.30"
+  ],
+  [
+   0.2,
+   "temple_left_shell_L",
+   "flex_tail_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.2,
+   "temple_right_shell_R",
+   "flex_tail_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.23,
+   "carriage_L",
+   "slider_nut_L",
+   "travel -0.30"
+  ],
+  [
+   0.231,
+   "front_body",
+   "camera_L",
+   "camera trim -3 deg"
+  ],
+  [
+   0.25,
+   "camera_L",
+   "flex_flap_parts_left_L",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.25,
+   "camera_L",
+   "flex_flap_parts_right_on_the_left",
+   "camera connector 0.70 mm"
+  ],
+  [
+   0.25,
+   "slider_adapter_L",
+   "slider_tray_L",
+   "travel -0.30"
+  ],
+  [
+   0.25,
+   "tof",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.25,
+   "tof",
+   "flex_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.25,
+   "tof",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.254,
+   "carriage_L",
+   "plate_rear_L",
+   "travel +1.65"
+  ],
+  [
+   0.271,
+   "front_bezel",
+   "carriage_L",
+   "travel -0.30"
+  ],
+  [
+   0.3,
+   "rod_upper_L",
+   "spring_L",
+   "travel +3.30"
+  ],
+  [
+   0.301,
+   "front_body",
+   "led_a_L",
+   "travel -0.30"
+  ],
+  [
+   0.301,
+   "front_body",
+   "led_b_L",
+   "travel -0.30"
+  ],
+  [
+   0.308,
+   "plate_rear_L",
+   "plate_front_L",
+   "travel +3.30"
+  ],
+  [
+   0.32,
+   "temple_left_lid_L",
+   "cell_L",
+   "travel -0.30"
+  ],
+  [
+   0.344,
+   "temple_key_L",
+   "flex_tail_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.35,
+   "hall_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.35,
+   "hall_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.35,
+   "slider_adapter_L",
+   "rod_upper_L",
+   "travel -0.30"
+  ],
+  [
+   0.35,
+   "slider_tray_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.35,
+   "slider_tray_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.358,
+   "nose_pad_S_L",
+   "led_b_L",
+   "travel -0.30"
+  ],
+  [
+   0.38,
+   "slider_adapter_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.397,
+   "temple_left_shell_L",
+   "flex_bend_L",
+   "travel -0.30"
+  ],
+  [
+   0.406,
+   "front_body",
+   "flex_camera_flap_L",
+   "camera trim -3 deg"
+  ],
+  [
+   0.406,
+   "front_body",
+   "plate_front_L",
+   "travel +0.80"
+  ],
+  [
+   0.419,
+   "carriage_L",
+   "slider_L",
+   "travel +0.00"
+  ],
+  [
+   0.42,
+   "plate_rear_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.42,
+   "plate_rear_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.42,
+   "temple_left_lid_L",
+   "flex_tail_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.44,
+   "front_body",
+   "tof",
+   "travel -0.30"
+  ],
+  [
+   0.47,
+   "camera_mount_L",
+   "flex_flap_parts_left_L",
+   "camera trim +3 deg"
+  ],
+  [
+   0.47,
+   "camera_mount_L",
+   "flex_flap_parts_right_on_the_left",
+   "camera trim +3 deg"
+  ],
+  [
+   0.48,
+   "temple_right_lid_R",
+   "flex_tail_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.5,
+   "front_body",
+   "slider_adapter_L",
+   "travel -0.30"
+  ],
+  [
+   0.5,
+   "front_body",
+   "temple_left_lid_L",
+   "travel -0.30"
+  ],
+  [
+   0.5,
+   "front_body",
+   "temple_right_lid_R",
+   "travel -0.30"
+  ],
+  [
+   0.501,
+   "front_body",
+   "slider_L",
+   "travel -0.30"
+  ],
+  [
+   0.594,
+   "temple_left_shell_L",
+   "flex_tail_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   0.6,
+   "front_body",
+   "cover_window_L",
+   "travel -0.30"
+  ],
+  [
+   0.607,
+   "plate_rear_L",
+   "ir_filter_L",
+   "camera trim +3 deg"
+  ],
+  [
+   0.64,
+   "spring_L",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   0.653,
+   "carriage_L",
+   "slider_tray_L",
+   "travel -0.30"
+  ],
+  [
+   0.683,
+   "temple_left_lid_L",
+   "flex_bend_L",
+   "travel -0.30"
+  ],
+  [
+   0.7,
+   "front_bezel",
+   "plate_front_L",
+   "travel -0.30"
+  ],
+  [
+   0.7,
+   "front_bezel",
+   "slider_nut_L",
+   "travel -0.30"
+  ],
+  [
+   0.7,
+   "slider_tray_L",
+   "hall_L",
+   "travel -0.30"
+  ],
+  [
+   0.703,
+   "front_body",
+   "flex_flap_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   0.703,
+   "front_body",
+   "flex_flap_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   0.8,
+   "carriage_L",
+   "cover_window_L",
+   "travel -0.30"
+  ],
+  [
+   0.87,
+   "temple_key_L",
+   "temple_left_lid_L",
+   "travel -0.30"
+  ],
+  [
+   0.88,
+   "plate_rear_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.88,
+   "slider_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.969,
+   "camera_L",
+   "flex_flat_L",
+   "camera trim -3 deg"
+  ],
+  [
+   0.99,
+   "plate_rear_L",
+   "led_a_L",
+   "travel -0.30"
+  ],
+  [
+   0.99,
+   "plate_rear_L",
+   "led_b_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "camera_mount_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "camera_mount_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "camera_mount_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "camera_mount_L",
+   "plate_rear_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "camera_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "camera_mount_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "nose_pad_S_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "ear_tip_short_L",
+   "cell_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "flex_camera_flap_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "flex_camera_flap_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "camera_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "camera_mount_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "flex_bend_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "flex_parts_right_R",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "hall_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "ir_filter_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "nose_pad_S_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "plate_rear_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "slider_adapter_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "slider_tray_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "tof",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "tof_stiffener",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_body",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_body",
+   "slider_nut_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "ir_filter_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "led_a_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "led_a_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "magnet_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "nose_pad_S_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "nose_pad_S_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "nose_pad_S_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "nose_pad_S_L",
+   "plate_rear_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "plate_front_L",
+   "camera_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "plate_front_L",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "plate_rear_L",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "rod_upper_L",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_adapter_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_adapter_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "rod_upper_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_tray_L",
+   "rod_upper_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "spring_L",
+   "cover_window_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "temple_right_shell_R",
+   "flex_tail_parts_right_R",
+   "travel -0.30"
+  ]
+ ],
+ "moving_gaps": [
+  [
+   0.0,
+   "front_body",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   0.02,
+   "carriage_L",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   0.03,
+   "carriage_L",
+   "rod_lower_L",
+   "travel +3.30"
+  ],
+  [
+   0.03,
+   "carriage_L",
+   "rod_upper_L",
+   "travel +3.30"
+  ],
+  [
+   0.112,
+   "slider_adapter_L",
+   "slider_L",
+   "travel +3.30"
+  ],
+  [
+   0.177,
+   "front_body",
+   "carriage_L",
+   "travel +2.50"
+  ],
+  [
+   0.2,
+   "front_bezel",
+   "spring_L",
+   "travel +3.30"
+  ],
+  [
+   0.25,
+   "slider_adapter_L",
+   "slider_tray_L",
+   "travel -0.30"
+  ],
+  [
+   0.254,
+   "carriage_L",
+   "plate_rear_L",
+   "travel +1.65"
+  ],
+  [
+   0.271,
+   "front_bezel",
+   "carriage_L",
+   "travel -0.30"
+  ],
+  [
+   0.3,
+   "rod_upper_L",
+   "spring_L",
+   "travel +3.30"
+  ],
+  [
+   0.308,
+   "plate_rear_L",
+   "plate_front_L",
+   "travel +3.30"
+  ],
+  [
+   0.35,
+   "slider_adapter_L",
+   "rod_upper_L",
+   "travel -0.30"
+  ],
+  [
+   0.38,
+   "slider_adapter_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   0.406,
+   "front_body",
+   "plate_front_L",
+   "travel +0.80"
+  ],
+  [
+   0.419,
+   "carriage_L",
+   "slider_L",
+   "travel +0.00"
+  ],
+  [
+   0.5,
+   "front_body",
+   "slider_adapter_L",
+   "travel -0.30"
+  ],
+  [
+   0.64,
+   "spring_L",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   0.653,
+   "carriage_L",
+   "slider_tray_L",
+   "travel -0.30"
+  ],
+  [
+   0.7,
+   "front_bezel",
+   "plate_front_L",
+   "travel -0.30"
+  ],
+  [
+   0.7,
+   "front_bezel",
+   "slider_nut_L",
+   "travel -0.30"
+  ],
+  [
+   0.8,
+   "carriage_L",
+   "cover_window_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "camera_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "camera_mount_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "carriage_L",
+   "nose_pad_S_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_bezel",
+   "slider_adapter_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_body",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "front_body",
+   "slider_nut_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "magnet_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "plate_front_L",
+   "camera_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "plate_front_L",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "plate_rear_L",
+   "spring_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "rod_upper_L",
+   "magnet_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_adapter_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_adapter_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "flex_flat_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "flex_parts_left_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "flex_parts_right_on_the_left",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "slider_nut_L",
+   "rod_upper_L",
+   "travel -0.30"
+  ],
+  [
+   1.0,
+   "spring_L",
+   "cover_window_L",
+   "travel -0.30"
+  ]
+ ],
+ "views": {
+  "eye box 24 x 16 mm seen by the camera, trim +0 deg": {},
+  "eye box 24 x 16 mm seen by the camera, trim -3 deg": {},
+  "eye box 24 x 16 mm seen by the camera, trim +3 deg": {},
+  "full 87 x 87 degree field of the camera (information)": {
+   "front_body": 1.152,
+   "camera_mount_L": 0.231,
+   "plate_rear_L": 183.578,
+   "plate_front_L": 42.099,
+   "cover_window_L": 0.047
+  },
+  "VL53L5CX Rx exclusion zone, travel -0.3": {},
+  "VL53L5CX Tx exclusion zone, travel -0.3": {},
+  "optical opening, travel -0.3": {},
+  "VL53L5CX Rx exclusion zone, travel +3.3": {},
+  "VL53L5CX Tx exclusion zone, travel +3.3": {},
+  "optical opening, travel +3.3": {},
+  "gaze cone from the eye's centre of rotation through the optical opening": {},
+  "LED A to the cornea (360 rays), 57 degrees off its axis": {},
+  "LED B to the cornea (360 rays), 57 degrees off its axis": {}
+ },
+ "rooms": {
+  "camera flap, connector side, 0.40 mm high, 19.7 mm2 beside the receptacle; mated 0.70, trim +0 deg": {},
+  "camera flap, connector side, 0.40 mm high, 18.8 mm2 beside the receptacle; mated 0.70, trim -3 deg": {},
+  "camera flap, connector side, 0.40 mm high, 20.7 mm2 beside the receptacle; mated 0.70, trim +3 deg": {},
+  "camera flap, connector side, 0.40 mm high, 19.6 mm2 beside the receptacle; mated 0.80, trim +0 deg": {},
+  "camera flap, connector side, 0.40 mm high, 18.5 mm2 beside the receptacle; mated 0.80, trim -3 deg": {},
+  "camera flap, connector side, 0.40 mm high, 20.6 mm2 beside the receptacle; mated 0.80, trim +3 deg": {},
+  "around the depth sensor, 1.0 mm high, 58 mm2 per side, travel -0.3": {},
+  "around the depth sensor, 1.0 mm high, 58 mm2 per side, travel +3.3": {}
+ },
+ "window_margin": {
+  "-0.30": 1.4,
+  "+0.00": 1.4,
+  "+0.80": 1.38,
+  "+1.65": 1.27,
+  "+2.50": 1.0,
+  "+3.30": 0.4
+ },
+ "paths": {
+  "temple key, from the front along the temple": {
+   "worst_overlap_mm3": 3.023,
+   "at": 18.0,
+   "pair": "temple_key_L / front_body"
+  },
+  "temple shell onto the key, from behind": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "camera mount along its slope": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "slider tray, from the front": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "slider adapter onto the tab of the slider, on the bench, from below": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "slider with its adapter into the tray, from the front": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "carriage with plate, magnet and both rods, from the front, over the adapter": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "bezel, swinging about the hooks under the brow (0 to 10 degrees)": {
+   "worst_overlap_mm3": 0.0,
+   "at": null,
+   "pair": null
+  },
+  "bezel against the body, 0 to 10 degrees": {
+   "worst_overlap_mm3": 0.955,
+   "at": 10.0,
+   "pair": "front_bezel / front_body"
+  },
+  "lid onto the shell, from the nose side": {
+   "worst_overlap_mm3": 0.277,
+   "at": 0.25,
+   "pair": "temple_left_lid_L / temple_left_shell_L"
+  }
+ },
+ "rods": {
+  "rod_upper, to the temple": {
+   "free_mm": 0.15,
+   "stopped_by": "front_body"
+  },
+  "rod_upper, to the nose": {
+   "free_mm": 0.15,
+   "stopped_by": "front_body"
+  },
+  "rod_lower, to the temple": {
+   "free_mm": 0.15,
+   "stopped_by": "front_body"
+  },
+  "rod_lower, to the nose": {
+   "free_mm": 0.45,
+   "stopped_by": "front_bezel"
+  }
+ },
+ "shrink": {
+  "plate_front in carriage, printed part at 100.0 %": {
+   "overlap_mm3": 0.0
+  },
+  "plate_front in carriage, printed part at 99.7 %": {
+   "overlap_mm3": 0.0
+  },
+  "plate_front in carriage, printed part at 99.5 %": {
+   "overlap_mm3": 0.0
+  },
+  "plate_rear in front_body, printed part at 100.0 %": {
+   "overlap_mm3": 0.0
+  },
+  "plate_rear in front_body, printed part at 99.7 %": {
+   "overlap_mm3": 0.0
+  },
+  "plate_rear in front_body, printed part at 99.5 %": {
+   "overlap_mm3": 0.0
+  },
+  "cover_window in front_bezel, printed part at 100.0 %": {
+   "overlap_mm3": 0.0
+  },
+  "cover_window in front_bezel, printed part at 99.7 %": {
+   "overlap_mm3": 0.0
+  },
+  "cover_window in front_bezel, printed part at 99.5 %": {
+   "overlap_mm3": 0.0
+  }
+ },
+ "threads": {
+  "screw_bezel_0": 3.92,
+  "screw_bezel_1_L": 3.92,
+  "screw_camera_L": 4.27,
+  "screw_key_0_L": 1.78,
+  "screw_key_1_L": 1.77,
+  "screw_lid_L": 3.9
+ },
+ "heads": {
+  "4": {
+   "inner_width": 142.6,
+   "overlaps": {},
+   "worst_on_the_way_in_mm3": 3.02
+  },
+  "6": {
+   "inner_width": 149.4,
+   "overlaps": {},
+   "worst_on_the_way_in_mm3": 3.38
+  },
+  "7": {
+   "inner_width": 152.9,
+   "overlaps": {},
+   "worst_on_the_way_in_mm3": 3.45
+  }
+ },
+ "plates3mf": {
+  "plate_1_front_ASA_black": {
+   "wanted": 8,
+   "placed": 8
+  },
+  "plate_2_fine_ASA_black_0.2_nozzle": {
+   "wanted": 10,
+   "placed": 10
+  },
+  "plate_3_keys_PA-CF": {
+   "wanted": 6,
+   "placed": 6
+  },
+  "plate_4_soft_TPU": {
+   "wanted": 8,
+   "placed": 8
+  },
+  "plate_5_dock_ASA_black": {
+   "wanted": 2,
+   "placed": 2
+  },
+  "plate_6_latch_PETG_orange": {
+   "wanted": 1,
+   "placed": 1
+  },
+  "plate_7_fixtures_PLA": {
+   "wanted": 10,
+   "placed": 10
+  }
+ },
+ "fit": {
+  "average head": {
+   "front_body": {
+    "overlap": 0.0,
+    "gap": 1.54
+   },
+   "front_bezel": {
+    "overlap": 0.0,
+    "gap": 5.62
+   },
+   "temple_key_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "carriage_L": {
+    "overlap": 0.0,
+    "gap": 8.25
+   },
+   "slider_adapter_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "slider_tray_L": {
+    "overlap": 0.0,
+    "gap": 10.68
+   },
+   "camera_mount_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "temple_left_shell_L": {
+    "overlap": 0.0,
+    "gap": 0.95
+   },
+   "temple_left_lid_L": {
+    "overlap": 0.0,
+    "gap": 0.05
+   },
+   "temple_right_shell_R": {
+    "overlap": 0.0,
+    "gap": 0.95
+   },
+   "temple_right_lid_R": {
+    "overlap": 0.0,
+    "gap": 0.08
+   },
+   "ear_tip_short_L": {
+    "overlap": 48.36,
+    "gap": 0.0
+   },
+   "nose_pad_S_L": {
+    "overlap": 0.67,
+    "gap": 0.0
+   }
+  },
+  "nose +4 mm": {
+   "front_body": {
+    "overlap": 46.48,
+    "gap": 0.0
+   },
+   "front_bezel": {
+    "overlap": 0.0,
+    "gap": 2.11
+   },
+   "temple_key_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "carriage_L": {
+    "overlap": 0.0,
+    "gap": 6.03
+   },
+   "slider_adapter_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "slider_tray_L": {
+    "overlap": 0.0,
+    "gap": 10.68
+   },
+   "camera_mount_L": {
+    "overlap": 0.0,
+    "gap": 12.0
+   },
+   "temple_left_shell_L": {
+    "overlap": 0.0,
+    "gap": 0.95
+   },
+   "temple_left_lid_L": {
+    "overlap": 0.0,
+    "gap": 0.05
+   },
+   "temple_right_shell_R": {
+    "overlap": 0.0,
+    "gap": 0.95
+   },
+   "temple_right_lid_R": {
+    "overlap": 0.0,
+    "gap": 0.08
+   },
+   "ear_tip_short_L": {
+    "overlap": 63.34,
+    "gap": 0.0
+   },
+   "nose_pad_S_L": {
+    "overlap": 230.36,
+    "gap": 0.0
+   }
+  }
+ },
+ "printed": {
+  "front_body": {
+   "material": "ASA",
+   "volume_cm3": 6.563,
+   "size": [
+    144.6,
+    45.3,
+    7.1
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.58,
+    "min": 0.41,
+    "share_below_0.8": 0.061,
+    "share_below_0.55": 0.0091
+   },
+   "overhang": {
+    "area": 157.3,
+    "flat_area": 93.1,
+    "widest_flat_span": 3.38
+   },
+   "reach": {
+    "mm": 1.6,
+    "at_height": 0.4,
+    "area": 57.2,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "front_bezel": {
+   "material": "ASA",
+   "volume_cm3": 3.704,
+   "size": [
+    144.6,
+    45.3,
+    6.5
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.45,
+    "min": 0.12,
+    "share_below_0.8": 0.138,
+    "share_below_0.55": 0.0896
+   },
+   "overhang": {
+    "area": 380.9,
+    "flat_area": 380.9,
+    "widest_flat_span": 1.4
+   },
+   "reach": {
+    "mm": 1.4,
+    "at_height": 1.0,
+    "area": 132.5,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_key": {
+   "material": "PA-CF",
+   "volume_cm3": 0.582,
+   "size": [
+    20.5,
+    14.2,
+    3.5
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.09,
+    "min": 0.25,
+    "share_below_0.8": 0.004,
+    "share_below_0.55": 0.0043
+   },
+   "overhang": {
+    "area": 9.3,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "carriage": {
+   "material": "ASA",
+   "volume_cm3": 0.312,
+   "size": [
+    45.2,
+    37.1,
+    4.1
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.4,
+    "min": 0.4,
+    "share_below_0.8": 0.199,
+    "share_below_0.55": 0.1408
+   },
+   "overhang": {
+    "area": 16.3,
+    "flat_area": 11.8,
+    "widest_flat_span": 1.61
+   },
+   "reach": {
+    "mm": 2.0,
+    "at_height": 2.1,
+    "area": 3.2,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "slider_adapter": {
+   "material": "ASA",
+   "volume_cm3": 0.042,
+   "size": [
+    8.8,
+    2.1,
+    3.2
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.78,
+    "min": 0.78,
+    "share_below_0.8": 0.031,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 8.9,
+    "flat_area": 8.9,
+    "widest_flat_span": 2.11
+   },
+   "reach": {
+    "mm": 2.1,
+    "at_height": 2.0,
+    "area": 8.8,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "slider_tray": {
+   "material": "ASA",
+   "volume_cm3": 0.131,
+   "size": [
+    32.9,
+    6.0,
+    3.2
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.6,
+    "min": 0.6,
+    "share_below_0.8": 0.538,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "camera_mount": {
+   "material": "ASA",
+   "volume_cm3": 0.946,
+   "size": [
+    24.0,
+    16.1,
+    12.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.6,
+    "min": 0.52,
+    "share_below_0.8": 0.073,
+    "share_below_0.55": 0.0009
+   },
+   "overhang": {
+    "area": 3.7,
+    "flat_area": 2.4,
+    "widest_flat_span": 0.76
+   },
+   "reach": {
+    "mm": 1.4,
+    "at_height": 8.7,
+    "area": 2.2,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_left_shell": {
+   "material": "ASA",
+   "volume_cm3": 2.739,
+   "size": [
+    98.9,
+    14.4,
+    6.8
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.8,
+    "min": 0.55,
+    "share_below_0.8": 0.002,
+    "share_below_0.55": 0.0007
+   },
+   "overhang": {
+    "area": 6.4,
+    "flat_area": 6.4,
+    "widest_flat_span": 0.51
+   },
+   "reach": {
+    "mm": 0.6,
+    "at_height": 0.9,
+    "area": 5.5,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_left_lid": {
+   "material": "ASA",
+   "volume_cm3": 1.322,
+   "size": [
+    98.9,
+    14.4,
+    2.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.98,
+    "min": 0.7,
+    "share_below_0.8": 0.005,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 1.6,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.2,
+    "at_height": 0.4,
+    "area": 8.7,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_right_shell": {
+   "material": "ASA",
+   "volume_cm3": 2.812,
+   "size": [
+    98.9,
+    14.4,
+    6.8
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.75,
+    "min": 0.5,
+    "share_below_0.8": 0.016,
+    "share_below_0.55": 0.0015
+   },
+   "overhang": {
+    "area": 27.0,
+    "flat_area": 27.0,
+    "widest_flat_span": 1.01
+   },
+   "reach": {
+    "mm": 1.7,
+    "at_height": 1.4,
+    "area": 2.5,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_right_lid": {
+   "material": "ASA",
+   "volume_cm3": 1.323,
+   "size": [
+    98.9,
+    14.4,
+    3.3
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.6,
+    "min": 0.5,
+    "share_below_0.8": 0.033,
+    "share_below_0.55": 0.0077
+   },
+   "overhang": {
+    "area": 20.3,
+    "flat_area": 18.7,
+    "widest_flat_span": 4.01
+   },
+   "reach": {
+    "mm": 2.0,
+    "at_height": 1.0,
+    "area": 16.2,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "ear_tip_short": {
+   "material": "TPU",
+   "volume_cm3": 1.796,
+   "size": [
+    39.2,
+    26.1,
+    5.3
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.83,
+    "min": 0.75,
+    "share_below_0.8": 0.007,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "nose_pad_S": {
+   "material": "TPU",
+   "volume_cm3": 0.468,
+   "size": [
+    13.1,
+    15.8,
+    8.7
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.0,
+    "min": 1.0,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 7.5,
+    "flat_area": 1.5,
+    "widest_flat_span": 0.83
+   },
+   "reach": {
+    "mm": 0.5,
+    "at_height": 2.0,
+    "area": 0.6,
+    "starts_in_air_mm2": 0.28
+   }
+  },
+  "ear_tip_long": {
+   "material": "TPU",
+   "volume_cm3": 1.894,
+   "size": [
+    46.1,
+    26.0,
+    5.3
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.84,
+    "min": 0.75,
+    "share_below_0.8": 0.006,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "nose_pad_L": {
+   "material": "TPU",
+   "volume_cm3": 0.596,
+   "size": [
+    13.1,
+    15.9,
+    10.3
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.0,
+    "min": 1.0,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 8.5,
+    "flat_area": 4.2,
+    "widest_flat_span": 1.49
+   },
+   "reach": {
+    "mm": 1.4,
+    "at_height": 2.0,
+    "area": 2.8,
+    "starts_in_air_mm2": 0.28
+   }
+  },
+  "dock_clip": {
+   "material": "ASA",
+   "volume_cm3": 1.61,
+   "size": [
+    19.0,
+    30.3,
+    12.5
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.83,
+    "min": 0.6,
+    "share_below_0.8": 0.004,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 71.5,
+    "flat_area": 71.5,
+    "widest_flat_span": 3.38
+   },
+   "reach": {
+    "mm": 1.6,
+    "at_height": 0.6,
+    "area": 57.6,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "dock_cover": {
+   "material": "ASA",
+   "volume_cm3": 0.737,
+   "size": [
+    19.0,
+    26.8,
+    4.5
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.6,
+    "min": 0.5,
+    "share_below_0.8": 0.08,
+    "share_below_0.55": 0.0033
+   },
+   "overhang": {
+    "area": 85.8,
+    "flat_area": 85.8,
+    "widest_flat_span": 7.81
+   },
+   "reach": {
+    "mm": 4.6,
+    "at_height": 3.4,
+    "area": 68.5,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "dock_latch": {
+   "material": "PETG",
+   "volume_cm3": 0.431,
+   "size": [
+    5.3,
+    22.9,
+    13.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.27,
+    "min": 0.63,
+    "share_below_0.8": 0.006,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 3.1,
+    "flat_area": 0.9,
+    "widest_flat_span": 0.27
+   },
+   "reach": {
+    "mm": 0.4,
+    "at_height": 3.6,
+    "area": 0.7,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "plate_dummy": {
+   "material": "PETG",
+   "volume_cm3": 1.966,
+   "size": [
+    43.0,
+    29.6,
+    1.9
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.85,
+    "min": 1.85,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "phantom_base": {
+   "material": "PLA",
+   "volume_cm3": 76.788,
+   "size": [
+    162.6,
+    104.0,
+    59.5
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 2.2,
+    "min": 0.8,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "phantom_eye": {
+   "material": "PLA",
+   "volume_cm3": 17.026,
+   "size": [
+    17.0,
+    56.2,
+    54.7
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 3.0,
+    "min": 1.39,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 95.4,
+    "flat_area": 65.5,
+    "widest_flat_span": 8.2
+   },
+   "reach": {
+    "mm": 3.6,
+    "at_height": 13.7,
+    "area": 48.6,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "rig_face": {
+   "material": "PLA",
+   "volume_cm3": 6.301,
+   "size": [
+    70.1,
+    75.0,
+    7.1
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.59,
+    "min": 0.41,
+    "share_below_0.8": 0.046,
+    "share_below_0.55": 0.0067
+   },
+   "overhang": {
+    "area": 106.9,
+    "flat_area": 66.9,
+    "widest_flat_span": 2.85
+   },
+   "reach": {
+    "mm": 1.6,
+    "at_height": 0.4,
+    "area": 44.7,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "rig_base": {
+   "material": "PLA",
+   "volume_cm3": 29.504,
+   "size": [
+    68.0,
+    104.0,
+    16.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 2.38,
+    "min": 0.8,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "travel_gauge": {
+   "material": "PLA",
+   "volume_cm3": 0.234,
+   "size": [
+    40.0,
+    5.0,
+    2.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 2.0,
+    "min": 2.0,
+    "share_below_0.8": 0.0,
+    "share_below_0.55": 0.0
+   },
+   "overhang": {
+    "area": 0.0,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_key_splay_6": {
+   "material": "PA-CF",
+   "volume_cm3": 0.612,
+   "size": [
+    20.7,
+    14.2,
+    3.6
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.08,
+    "min": 0.25,
+    "share_below_0.8": 0.004,
+    "share_below_0.55": 0.0043
+   },
+   "overhang": {
+    "area": 9.3,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "temple_key_splay_7": {
+   "material": "PA-CF",
+   "volume_cm3": 0.627,
+   "size": [
+    20.8,
+    14.2,
+    3.8
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 1.09,
+    "min": 0.25,
+    "share_below_0.8": 0.005,
+    "share_below_0.55": 0.0048
+   },
+   "overhang": {
+    "area": 9.1,
+    "flat_area": 0.0,
+    "widest_flat_span": 0.0
+   },
+   "reach": {
+    "mm": 0.0,
+    "at_height": 0.0,
+    "area": 0.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "camera_mount_trim_m3": {
+   "material": "ASA",
+   "volume_cm3": 0.924,
+   "size": [
+    24.2,
+    16.1,
+    12.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.6,
+    "min": 0.54,
+    "share_below_0.8": 0.077,
+    "share_below_0.55": 0.0014
+   },
+   "overhang": {
+    "area": 3.8,
+    "flat_area": 2.2,
+    "widest_flat_span": 0.79
+   },
+   "reach": {
+    "mm": 1.2,
+    "at_height": 8.7,
+    "area": 2.0,
+    "starts_in_air_mm2": 0.0
+   }
+  },
+  "camera_mount_trim_p3": {
+   "material": "ASA",
+   "volume_cm3": 0.963,
+   "size": [
+    23.9,
+    16.1,
+    12.0
+   ],
+   "watertight": true,
+   "bodies": 1,
+   "walls": {
+    "p01": 0.6,
+    "min": 0.52,
+    "share_below_0.8": 0.07,
+    "share_below_0.55": 0.0021
+   },
+   "overhang": {
+    "area": 3.6,
+    "flat_area": 2.6,
+    "widest_flat_span": 0.73
+   },
+   "reach": {
+    "mm": 1.5,
+    "at_height": 8.7,
+    "area": 2.5,
+    "starts_in_air_mm2": 0.0
+   }
+  }
+ },
+ "size": {
+  "front width": 144.6,
+  "front height": 45.3,
+  "front depth": 8.55,
+  "front face to rear of the camera mounts": 17.95,
+  "overall depth with ear tips": 134.4,
+  "overall width at the ears": 159.88,
+  "overall height": 45.95,
+  "temple height": 14.4,
+  "temple thickness": 7.8,
+  "window": [
+   47.5,
+   33.2,
+   1.0
+  ]
+ },
+ "mass": {
+  "rows": [
+   [
+    "front_body",
+    "printed",
+    "ASA",
+    7.022
+   ],
+   [
+    "front_bezel",
+    "printed",
+    "ASA",
+    3.964
+   ],
+   [
+    "temple_key_L",
+    "printed",
+    "PA-CF",
+    0.617
+   ],
+   [
+    "temple_key_R",
+    "printed",
+    "PA-CF",
+    0.617
+   ],
+   [
+    "carriage_L",
+    "printed",
+    "ASA",
+    0.334
+   ],
+   [
+    "carriage_R",
+    "printed",
+    "ASA",
+    0.334
+   ],
+   [
+    "slider_adapter_L",
+    "printed",
+    "ASA",
+    0.045
+   ],
+   [
+    "slider_adapter_R",
+    "printed",
+    "ASA",
+    0.045
+   ],
+   [
+    "slider_tray_L",
+    "printed",
+    "ASA",
+    0.14
+   ],
+   [
+    "slider_tray_R",
+    "printed",
+    "ASA",
+    0.14
+   ],
+   [
+    "camera_mount_L",
+    "printed",
+    "ASA",
+    1.012
+   ],
+   [
+    "camera_mount_R",
+    "printed",
+    "ASA",
+    1.012
+   ],
+   [
+    "temple_left_shell_L",
+    "printed",
+    "ASA",
+    2.93
+   ],
+   [
+    "temple_left_lid_L",
+    "printed",
+    "ASA",
+    1.415
+   ],
+   [
+    "temple_right_shell_R",
+    "printed",
+    "ASA",
+    3.009
+   ],
+   [
+    "temple_right_lid_R",
+    "printed",
+    "ASA",
+    1.415
+   ],
+   [
+    "ear_tip_short_L",
+    "printed",
+    "TPU",
+    1.63
+   ],
+   [
+    "ear_tip_short_R",
+    "printed",
+    "TPU",
+    1.63
+   ],
+   [
+    "nose_pad_S_L",
+    "printed",
+    "TPU",
+    0.425
+   ],
+   [
+    "nose_pad_S_R",
+    "printed",
+    "TPU",
+    0.425
+   ],
+   [
+    "plate_rear_L",
+    "bought",
+    "PMMA",
+    2.321
+   ],
+   [
+    "plate_rear_R",
+    "bought",
+    "PMMA",
+    2.321
+   ],
+   [
+    "plate_front_L",
+    "bought",
+    "PMMA",
+    2.321
+   ],
+   [
+    "plate_front_R",
+    "bought",
+    "PMMA",
+    2.321
+   ],
+   [
+    "slider_L",
+    "bought",
+    "steel",
+    3.2
+   ],
+   [
+    "slider_R",
+    "bought",
+    "steel",
+    3.2
+   ],
+   [
+    "slider_nut_L",
+    "bought",
+    "steel",
+    0.3
+   ],
+   [
+    "slider_nut_R",
+    "bought",
+    "steel",
+    0.3
+   ],
+   [
+    "rod_upper_L",
+    "bought",
+    "steel",
+    0.246
+   ],
+   [
+    "rod_upper_R",
+    "bought",
+    "steel",
+    0.246
+   ],
+   [
+    "rod_lower_L",
+    "bought",
+    "steel",
+    0.086
+   ],
+   [
+    "rod_lower_R",
+    "bought",
+    "steel",
+    0.086
+   ],
+   [
+    "spring_L",
+    "bought",
+    "steel",
+    0.03
+   ],
+   [
+    "spring_R",
+    "bought",
+    "steel",
+    0.03
+   ],
+   [
+    "magnet_L",
+    "bought",
+    "steel",
+    0.025
+   ],
+   [
+    "magnet_R",
+    "bought",
+    "steel",
+    0.025
+   ],
+   [
+    "camera_L",
+    "bought",
+    "module",
+    0.3
+   ],
+   [
+    "camera_R",
+    "bought",
+    "module",
+    0.3
+   ],
+   [
+    "ir_filter_L",
+    "bought",
+    "acrylic",
+    0.02
+   ],
+   [
+    "ir_filter_R",
+    "bought",
+    "acrylic",
+    0.02
+   ],
+   [
+    "led_a_L",
+    "bought",
+    "led",
+    0.005
+   ],
+   [
+    "led_a_R",
+    "bought",
+    "led",
+    0.005
+   ],
+   [
+    "led_b_L",
+    "bought",
+    "led",
+    0.005
+   ],
+   [
+    "led_b_R",
+    "bought",
+    "led",
+    0.005
+   ],
+   [
+    "hall_L",
+    "bought",
+    "ic",
+    0.002
+   ],
+   [
+    "hall_R",
+    "bought",
+    "ic",
+    0.002
+   ],
+   [
+    "tof",
+    "bought",
+    "ic",
+    0.07
+   ],
+   [
+    "tof_stiffener",
+    "bought",
+    "FR4",
+    0.021
+   ],
+   [
+    "cell_L",
+    "bought",
+    "cell",
+    4.0
+   ],
+   [
+    "cell_R",
+    "bought",
+    "cell",
+    4.0
+   ],
+   [
+    "core_R",
+    "bought",
+    "board",
+    1.6
+   ],
+   [
+    "flex_flat_L",
+    "bought",
+    "flex",
+    0.167
+   ],
+   [
+    "flex_flat_R",
+    "bought",
+    "flex",
+    0.167
+   ],
+   [
+    "flex_camera_flap_L",
+    "bought",
+    "flex",
+    0.06
+   ],
+   [
+    "flex_camera_flap_R",
+    "bought",
+    "flex",
+    0.06
+   ],
+   [
+    "flex_bend_L",
+    "bought",
+    "flex",
+    0.005
+   ],
+   [
+    "flex_bend_R",
+    "bought",
+    "flex",
+    0.005
+   ],
+   [
+    "flex_tail_left_L",
+    "bought",
+    "flex",
+    0.118
+   ],
+   [
+    "flex_tail_right_R",
+    "bought",
+    "flex",
+    0.081
+   ],
+   [
+    "flex_parts_left_L",
+    "bought",
+    "ic",
+    0.08
+   ],
+   [
+    "flex_tail_parts_left_L",
+    "bought",
+    "ic",
+    0.1
+   ],
+   [
+    "flex_flap_parts_left_L",
+    "bought",
+    "ic",
+    0.01
+   ],
+   [
+    "flex_camera_stiffener_L",
+    "bought",
+    "FR4",
+    0.016
+   ],
+   [
+    "flex_camera_stiffener_R",
+    "bought",
+    "FR4",
+    0.016
+   ],
+   [
+    "flex_parts_right_R",
+    "bought",
+    "ic",
+    0.08
+   ],
+   [
+    "flex_tail_parts_right_R",
+    "bought",
+    "ic",
+    0.1
+   ],
+   [
+    "flex_flap_parts_right_R",
+    "bought",
+    "ic",
+    0.01
+   ],
+   [
+    "screw_bezel_0",
+    "bought",
+    "steel",
+    0.109
+   ],
+   [
+    "screw_bezel_1_L",
+    "bought",
+    "steel",
+    0.109
+   ],
+   [
+    "screw_bezel_1_R",
+    "bought",
+    "steel",
+    0.109
+   ],
+   [
+    "screw_camera_L",
+    "bought",
+    "steel",
+    0.14
+   ],
+   [
+    "screw_camera_R",
+    "bought",
+    "steel",
+    0.14
+   ],
+   [
+    "cover_window_L",
+    "bought",
+    "PMMA",
+    1.695
+   ],
+   [
+    "cover_window_R",
+    "bought",
+    "PMMA",
+    1.695
+   ],
+   [
+    "screw_key_0_L",
+    "bought",
+    "steel",
+    0.077
+   ],
+   [
+    "screw_key_0_R",
+    "bought",
+    "steel",
+    0.077
+   ],
+   [
+    "screw_key_1_L",
+    "bought",
+    "steel",
+    0.077
+   ],
+   [
+    "screw_key_1_R",
+    "bought",
+    "steel",
+    0.077
+   ],
+   [
+    "screw_lid_L",
+    "bought",
+    "steel",
+    0.093
+   ],
+   [
+    "screw_lid_R",
+    "bought",
+    "steel",
+    0.093
+   ],
+   [
+    "wires, solder, adhesive, foam",
+    "allowance",
+    "",
+    1.5
+   ]
+  ],
+  "total": 62.64,
+  "cg": [
+   -1.85,
+   7.49,
+   -6.86
+  ],
+  "nose": 53.6,
+  "ears": 9.0,
+  "nose_z": 6.3,
+  "ear_z": -85.1,
+  "pads": {
+   "area_mm2": 110.6,
+   "normal_up": 0.3,
+   "force_N": {
+    "0": 0.87,
+    "0.3": 0.45,
+    "0.6": 0.3
+   },
+   "kPa": {
+    "0": 7.8,
+    "0.3": 4.0,
+    "0.6": 2.7
+   }
+  }
+ }
+}

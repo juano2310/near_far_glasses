@@ -1,0 +1,49 @@
+NEAR FAR FRONT Rev B, checks of 2026-12-27. Nothing has been built.
+
+[KiCad 7 design rules]
+{}
+['** Found 0 DRC violations **', '** Found 0 unconnected pads **', '** Found 0 Footprint errors **']
+
+[Schematic against board]
+front.kicad_sch against front.kicad_pcb: 41 parts, 60 nets, 192 pins compared, 0 differences, 0 open connections; board-only: FID1, FID2, FID3, FID4
+
+[Solder mask webs, limit 0.12 mm]
+F.Mask: 113 openings, smallest webs: 0.120 mm U1.A5 | U1.B4; 0.120 mm U1.B4 | U1.A3; 0.120 mm U1.B4 | U1.A4; 0.120 mm U1.C3 | U1.B4  -> all at or above 0.12 mm
+B.Mask: 98 openings, smallest webs: 0.130 mm C24.1 | C27.1; 0.130 mm C21.1 | C23.1; 0.130 mm C21.2 | C23.2; 0.130 mm C24.2 | C27.2  -> all at or above 0.12 mm
+
+[J1 against CORE]
+J1: 50 contacts against CORE Rev A, along-row deviation 0.0000 mm, 0 wrong. Open on purpose: HALL_L, HALL_R, ML_A1, ML_A2, ML_B1, ML_B2, MR_B1, MR_B2
+
+[Flex: cameras, hinge, stiffeners, mask]
+1  camera receptacles: 48 lands, largest offset along the row 0.000 mm, 0 wrong
+2  hinge left: 0 vias, 0 lands, 1 traces, steepest 0.00 deg to the right angle, traces cover 0.00 mm on the front and 0.70 mm on the rear of 5.10
+2  hinge right: 0 vias, 0 lands, 37 traces, steepest 0.00 deg to the right angle, traces cover 2.42 mm on the front and 2.41 mm on the rear of 5.10
+3  J1              72 lands on it, 5.50 mm to the nearest bend
+3  depth sensor    33 lands on it, 1.05 mm to the nearest bend
+3  left cell        4 lands on it, 17.90 mm to the nearest bend
+3  camera left     36 lands on it, 0.32 mm to the nearest bend
+3  camera right    36 lands on it, 0.32 mm to the nearest bend
+   0 problems; smallest distance from a land to the edge it stands inside: 0.08 mm
+4  11 mask areas, 680 of 1627 mm2, 0 openings outside; nearest to a bend (0.14999999999999858, 'corner left')
+5  SCL0 runs over the square wave for 71 mm
+5  SDA0 runs over the square wave for 78 mm
+5  all together 149 mm of front traces over the square wave (1 kHz, a few volts, edges slowed by 440 ohm and the cells)
+FLEX CHECK ok
+
+[Folded in 3D against the frame]
+receptacle off by [-0.001  0.    -0.001] axis 1.0
+tail direction 1.0
+tail s 24.0 v 0: off by [-0.    -0.021  0.   ]
+tail s 24.0 v 1.355: off by [ 0.027 -0.021  0.001]
+tail s 30 v -5: off by [-0.101 -0.026 -0.004]
+LED 0 off by [ 0.    -0.015] z 11.94
+LED 1 off by [ 0.    -0.015] z 11.94
+FOLD CHECK ok
+with the front for ordinary lenses:
+FOLD CHECK ok
+
+[Second opinion: KiCad 9.0.8, all severities]
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+electrical rules: Found 0 violations

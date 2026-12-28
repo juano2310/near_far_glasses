@@ -1,0 +1,24 @@
+nominal eye, never calibrated                  seen 100.0% gaze 0.61 deg | vergence rms 0.27 D bias +0.25 noise 0.02 worst 0.68 | 4m 0.24 1.5m 0.24 1m 0.26 0.6m 0.30 0.4m 0.31 | slip +0.01 -0.01 +0.00
+nominal eye, 5 perfect looks                   seen 100.0% gaze 0.52 deg | vergence rms 0.08 D bias +0.00 noise 0.01 worst 0.25 | 4m 0.07 1.5m 0.07 1m 0.08 0.6m 0.09 0.4m 0.08 | slip +0.01 -0.02 -0.01
+nominal eye, 5 looks                           seen 100.0% gaze 0.94 deg | vergence rms 0.09 D bias -0.00 noise 0.01 worst 0.24 | 4m 0.08 1.5m 0.08 1m 0.08 0.6m 0.08 0.4m 0.11 | slip +0.03 -0.06 -0.02
+  frame 1 mm down the nose                     seen 100.0% gaze 0.94 deg | vergence rms 0.09 D bias -0.01 noise 0.01 worst 0.25 | 4m 0.08 1.5m 0.10 1m 0.10 0.6m 0.09 0.4m 0.09 | slip +0.00 -0.96 +0.39
+  frame 2 mm down the nose                     seen  87.0% gaze 1.03 deg | vergence rms 0.13 D bias -0.00 noise 0.06 worst 1.68 | 4m 0.09 1.5m 0.06 1m 0.07 0.6m 0.10 0.4m 0.24 | slip -0.03 -1.97 +0.82
+  frame 1 mm sideways                          seen 100.0% gaze 1.01 deg | vergence rms 0.11 D bias +0.03 noise 0.02 worst 0.39 | 4m 0.10 1.5m 0.11 1m 0.10 0.6m 0.11 0.4m 0.11 | slip +1.00 +0.02 +0.03
+  pupil 2.4 mm (calibrated at 4.0 mm)          seen 100.0% gaze 0.96 deg | vergence rms 0.15 D bias -0.12 noise 0.02 worst 0.36 | 4m 0.14 1.5m 0.15 1m 0.14 0.6m 0.16 0.4m 0.18 | slip -0.02 -0.02 -0.01
+  pupil 6.4 mm (calibrated at 4.0 mm)          seen 100.0% gaze 1.18 deg | vergence rms 0.25 D bias +0.13 noise 0.11 worst 2.05 | 4m 0.20 1.5m 0.20 1m 0.29 0.6m 0.30 0.4m 0.25 | slip +0.01 -0.09 -0.04
+person 1, real unit, never calibrated          seen 100.0% gaze 5.43 deg | vergence rms 0.80 D bias -0.74 noise 0.02 worst 1.79 | 4m 0.72 1.5m 0.78 1m 0.77 0.6m 0.81 0.4m 0.92 | slip -2.08 -0.64 +0.18
+person 1, real unit, 5 looks                   seen 100.0% gaze 0.73 deg | vergence rms 0.13 D bias +0.02 noise 0.01 worst 0.35 | 4m 0.13 1.5m 0.14 1m 0.13 0.6m 0.14 0.4m 0.13 | slip -0.01 +0.02 +0.00
+  same, 1 mm slip in a random direction        seen 100.0% gaze 0.71 deg | vergence rms 0.09 D bias +0.00 noise 0.01 worst 0.26 | 4m 0.10 1.5m 0.08 1m 0.09 0.6m 0.08 0.4m 0.09 | slip -0.90 -0.25 +0.40
+person 2, real unit, never calibrated          seen 100.0% gaze 3.71 deg | vergence rms 0.68 D bias -0.21 noise 0.03 worst 1.79 | 4m 0.64 1.5m 0.53 1m 0.61 0.6m 0.72 0.4m 0.85 | slip +0.80 +0.46 +0.46
+person 2, real unit, 5 looks                   seen 100.0% gaze 0.59 deg | vergence rms 0.10 D bias +0.01 noise 0.01 worst 0.27 | 4m 0.10 1.5m 0.09 1m 0.09 0.6m 0.12 0.4m 0.10 | slip -0.00 +0.01 -0.01
+  same, 1 mm slip in a random direction        seen 100.0% gaze 0.61 deg | vergence rms 0.09 D bias +0.04 noise 0.01 worst 0.31 | 4m 0.08 1.5m 0.08 1m 0.10 0.6m 0.11 0.4m 0.10 | slip +0.53 -0.76 -0.59
+person 3, real unit, 5 looks                   seen 100.0% gaze 0.85 deg | vergence rms 0.10 D bias -0.01 noise 0.02 worst 0.28 | 4m 0.11 1.5m 0.10 1m 0.10 0.6m 0.12 0.4m 0.09 | slip +0.02 -0.01 +0.02
+  same, 1 mm slip in a random direction        seen  99.9% gaze 0.98 deg | vergence rms 0.17 D bias +0.00 noise 0.09 worst 2.29 | 4m 0.11 1.5m 0.11 1m 0.28 0.6m 0.13 0.4m 0.13 | slip +0.34 -0.06 -0.98
+person 4, real unit, 5 looks                   seen 100.0% gaze 0.70 deg | vergence rms 0.08 D bias -0.02 noise 0.01 worst 0.21 | 4m 0.09 1.5m 0.08 1m 0.08 0.6m 0.08 0.4m 0.09 | slip +0.02 +0.01 -0.01
+  same, 1 mm slip in a random direction        seen 100.0% gaze 0.68 deg | vergence rms 0.11 D bias -0.01 noise 0.01 worst 0.35 | 4m 0.10 1.5m 0.12 1m 0.12 0.6m 0.09 0.4m 0.12 | slip -0.80 +0.34 +0.51
+person 5, real unit, 5 looks                   seen  99.9% gaze 0.95 deg | vergence rms 0.19 D bias -0.11 noise 0.02 worst 0.47 | 4m 0.23 1.5m 0.20 1m 0.21 0.6m 0.17 0.4m 0.15 | slip -0.05 -0.12 -0.08
+  same, 1 mm slip in a random direction        seen 100.0% gaze 1.09 deg | vergence rms 0.25 D bias -0.20 noise 0.06 worst 1.76 | 4m 0.26 1.5m 0.26 1m 0.24 0.6m 0.22 0.4m 0.29 | slip +0.21 +0.60 +0.82
+person 6, real unit, 5 looks                   seen 100.0% gaze 1.20 deg | vergence rms 0.21 D bias +0.02 noise 0.07 worst 1.25 | 4m 0.15 1.5m 0.16 1m 0.23 0.6m 0.24 0.4m 0.24 | slip -0.04 -0.08 +0.00
+  same, 1 mm slip in a random direction        seen 100.0% gaze 1.12 deg | vergence rms 0.23 D bias -0.09 noise 0.02 worst 0.70 | 4m 0.19 1.5m 0.18 1m 0.19 0.6m 0.24 0.4m 0.32 | slip -0.32 -0.32 -0.87
+mean over 6 people: 0.14 D rms, with 1 mm slip 0.17 D rms
+look 1 lost (0, 0 frames)
