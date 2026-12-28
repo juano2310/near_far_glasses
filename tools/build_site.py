@@ -9,7 +9,7 @@ a = a.parse_args(); O = pathlib.Path(a.out); url = a.site_url.rstrip('/')+'/'
 if O.exists(): shutil.rmtree(O)
 O.mkdir(parents=True); (O / 'files').mkdir(); (O / '.nojekyll').touch()
 for d in ('fonts', 'img', 'data', 'vendor'): shutil.copytree(R / 'site' / d, O / d)
-for f in ('tokens.css', 'rd.css', 'page.css', 'page.js', 'stage.js', 'eyes.js', 'site.css', 'viewer.js', 'chart.js', 'favicon.svg', 'live/worker.js', 'live/live.wasm'): (O / f).parent.mkdir(exist_ok=True); shutil.copy(R / 'site' / f, O / f)
+for f in ('tokens.css', 'rd.css', 'page.css', 'page.js', 'stage.js', 'parts.js', 'eyes.js', 'site.css', 'viewer.js', 'chart.js', 'favicon.svg', 'live/worker.js', 'live/live.wasm'): (O / f).parent.mkdir(exist_ok=True); shutil.copy(R / 'site' / f, O / f)
 (O / 'vendor/three.entry.js').unlink()                                 # only for building vendor/three.js
 for f in ('index.html', 'rev-a.html', '404.html'): (O / f).write_text((R / 'site' / f).read_text(encoding='utf-8').replace('%SITE_URL%', url).replace('%REPO%', a.repo), encoding='utf-8')
 def pack(name, folder, pairs):

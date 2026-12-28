@@ -10,3 +10,4 @@ sim/analysis/fonts/
 hardware/cad/revb/out/mesh.json
 hardware/cad/revb/out/bust.json
 _site/
+site/tools/out/

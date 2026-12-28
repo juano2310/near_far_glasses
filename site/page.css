@@ -13,6 +13,7 @@ img { display: block; max-width: 100%; height: auto; }
 .skip:focus { top: var(--rd-space-2); }
 .only-live { display: none !important; }
 .film .only-live { display: revert !important; }
+.film span.only-live { display: inline !important; }
 
 /* the bar */
 .site-nav { position: sticky; top: 0; z-index: 10; background: rgb(10 10 9 / .0); border-bottom-color: transparent; transition: background-color 300ms, border-color 300ms; }
@@ -76,7 +77,8 @@ html:not(.film) .hint { display: none; }
 .scene__text { isolation: isolate; }
 
 /* parts */
-.scene--parts .scene__text { width: min(100%, 380px); }
+.scene--parts .scene__text { width: min(100%, 360px); }
+.film .scene--parts { touch-action: pan-y; cursor: grab; } .film .scene--parts:active { cursor: grabbing; } .film .scene--parts .scene__text { cursor: auto; }
 .parts { width: 100%; border-top: 1px solid var(--rd-line); }
 .parts button { width: 100%; padding: 11px 0; border: 0; border-bottom: 1px solid var(--rd-line); background: none; text-align: left; font-size: 15px; line-height: 1.35; color: var(--rd-muted); cursor: pointer; transition: color 160ms, border-color 160ms, padding-left 260ms var(--ease); }
 .parts b { display: block; font-weight: 500; font-size: 17px; color: var(--rd-text); }

@@ -29,7 +29,7 @@ async function film() {
   const c = $('#stage'); if (!root.classList.contains('film')) return; const still = () => root.classList.remove('film', 'live'); const probe = document.createElement('canvas').getContext('webgl2'); if (!probe) return still(); probe.getExtension('WEBGL_lose_context')?.loseContext();
   const phone = Math.min(innerWidth, innerHeight) < 620;
   try { stage = new Stage(c, { low: phone }); await Promise.all([stage.load(), document.fonts.load('500 84px "Archivo Expanded"').catch(() => 0), document.fonts.load('400 38px Archivo').catch(() => 0), document.fonts.load('500 11px "JetBrains Mono"').catch(() => 0)]); stage.drawPage(); if (Q.has('t')) stage.intro = 0; } catch (e) { console.warn(e); stage = null; return still(); }
-  const title = $('#hero-title'), hud = $('#hud'), g = hud.getContext('2d'); let W = 0, H = 0, D = 1; const smooth = { i: 0, first: true }; let t0 = now(), last = t0, slow = 0, sum = 0, many = 0, frames = 0;
+  const title = $('#hero-title'), hud = $('#hud'), g = hud.getContext('2d'); let W = 0, H = 0, D = 1; const smooth = { i: 0, first: true }; let t0 = now(), last = t0, slow = 0, frames = 0;
   if (!touch) { const h = $('#hint'); h.hidden = false; }
 
   // -- where the page is: a number between the scenes, 0 = first
@@ -55,7 +55,10 @@ async function film() {
   const nf = $('#wear-title'), looks = $$('[data-look]');
 
   // -- parts under the pointer
-  const plist = $('#part-list'); let tour = 0, stop = 0; const setHot = n => { stage.hot = n || null; $$('#part-list button').forEach(b => b.classList.toggle('is-on', b.dataset.part === n)); };
+  const plist = $('#part-list'), PARTS = $$('#part-list button'), sec = $('#parts'); let tour = 0, stop = 0, grip = null; const setHot = n => { stage.active = n || null; PARTS.forEach(b => b.classList.toggle('is-on', b.dataset.part === n)); }, hold = s => { tour = now() + s; };
+  plist.addEventListener('pointerover', e => { const b = e.target.closest('button'); if (b && e.pointerType === 'mouse') { setHot(b.dataset.part); hold(3); } }); plist.addEventListener('focusin', e => { const b = e.target.closest('button'); if (b && b.matches(':focus-visible')) { setHot(b.dataset.part); hold(8); } }); plist.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { setHot(b.dataset.part); stop = PARTS.indexOf(b) + 1; hold(9); } });
+  // drag to turn the parts, with some weight
+  sec.addEventListener('pointerdown', e => { if (e.target.closest('button, a') || e.button) return; grip = { x: e.clientX, t: now() }; stage.orbit.held = true; stage.orbit.spin = 0; }); addEventListener('pointermove', e => { if (!grip || !stage) return; const dx = e.clientX - grip.x, t = now(); grip.x = e.clientX; stage.orbit.turn -= dx * .38; stage.orbit.spin = mix(stage.orbit.spin, -dx * .38 / Math.max(.008, t - grip.t), .35); grip.t = t; hold(7); }, { passive: true }); for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => { if (!grip) return; grip = null; if (stage) { stage.orbit.held = false; stage.orbit.spin = clamp(stage.orbit.spin, -260, 260); } });
   plist.addEventListener('pointerover', e => { const b = e.target.closest('button'); if (b) { setHot(b.dataset.part); tour = now() + 3; } }); plist.addEventListener('pointerleave', () => setHot(null)); plist.addEventListener('focusin', e => setHot(e.target.dataset.part)); plist.addEventListener('focusout', () => setHot(null)); plist.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { setHot(b.dataset.part); tour = now() + 6; } });
 
   // -- marks drawn over the picture
@@ -77,28 +80,43 @@ async function film() {
       const by = tall ? H * .085 + 20 : Math.min(H * .15, 150); const room = tall ? a : a * clamp((title.getBoundingClientRect().top - by - 118) / 30); if (room > .01) { g.save(); g.globalAlpha = room; g.strokeStyle = INK; const bx = tall ? 24 : Math.max(40, W * .335 - 170), an = 225 * RAD, x1 = L.x + Math.cos(an) * L.r, y1 = L.y + Math.sin(an) * L.r; if (!tall) { line(x1, y1, bx + 262, by + 30, bx, by + 30); }
         const row = [['Gaze', read.a], ['Pupil', read.p], ['Looks at', read.d], ['Near lens', read.n]]; const yy = tall ? H * .47 : by + 50; if (tall) { [['Looks at', read.d], ['Near lens', read.n]].forEach(([k, v], i) => { text(k, 24 + i * (W / 2 - 12), yy); text(v, 24 + i * (W / 2 - 12), yy + 17, { c: k === 'Near lens' && G.near ? HOT : INK }); }); } else { text(L.shut ? 'Blink' : L.f > .8 ? 'Left eye' : 'Left eye, searching', bx, by + 20, { c: L.shut || L.f > .8 ? INK : HOT }); row.forEach(([k, v], i) => { text(k, bx, yy + i * 18, { c: DIM }); text(v, bx + 96, yy + i * 18, { c: k === 'Near lens' && G.near ? HOT : INK }); }); } g.restore(); }
     }
-    if (w.both > 0) { const a = w.both; ring(0, a, false, t, dt); ring(1, a, false, t, dt); s.partAt('depth_sensor', q, 0, 0, 1); note(q.x, q.y, q.x + (tall ? 26 : 54), q.y - H * (tall ? .10 : .17), 'Depth sensor', a); s.partAt('camera_R', q); note(q.x, q.y, q.x + (tall ? 18 : -20), q.y + H * (tall ? .13 : .27), 'Eye camera', a, { sub: tall ? '' : 'behind the rim' }); s.partAt('cell_L', q, 12, -12, 0); note(q.x, q.y, q.x + (tall ? -16 : 40), q.y + H * (tall ? .165 : .22), G.near ? 'Near lens on' : 'Near lens off', a, { c: G.near ? HOT : INK }); }
+    if (w.both > 0) { const a = w.both; ring(0, a, false, t, dt); ring(1, a, false, t, dt); s.flexAt(0, 14.3, q); note(q.x, q.y, q.x + (tall ? 26 : 54), q.y - H * (tall ? .10 : .17), 'Depth sensor', a); s.partAt('camera_R', q); note(q.x, q.y, q.x + (tall ? 18 : -20), q.y + H * (tall ? .13 : .27), 'Eye camera', a, { sub: tall ? '' : 'behind the rim' }); s.partAt('cell_L', q, 12, -12, 0); note(q.x, q.y, q.x + (tall ? -16 : 40), q.y + H * (tall ? .165 : .22), G.near ? 'Near lens on' : 'Near lens off', a, { c: G.near ? HOT : INK }); }
     if (w.gaze > 0) { const a = w.gaze, v = s.aimAt, z = s.card.position, p = s.project(z.clone(), q); g.save(); g.globalAlpha = a; const nw = tall ? 130 : 205, sx = p.x + (tall ? 18 : 34) + nw > W - 14 ? p.x - (tall ? 24 : 44) - nw : p.x + (tall ? 18 : 34), sy = Math.max(118, p.y - (tall ? 60 : 84)); text(cmText(G.d), sx, sy, { s: tall ? 34 : 56, w: 400, f: '"Archivo Expanded", Archivo, sans-serif', ls: '-2px' }); text(G.near ? 'Near lens on' : 'Near lens off', sx + 2, sy + 22, { c: G.near ? HOT : DIM }); const at = (r, d) => s.project(z.clone().set(r * Math.sin(d * RAD), -46, r * Math.cos(d * RAD)), q); for (const [r, l] of [[600, '60 cm'], [800, '80 cm']]) { const b = at(r, tall ? 14 : 36); text(l, b.x + 8, b.y + (r === 600 ? 14 : -6)); } const m = at(700, tall ? -12 : -8); text('No change', m.x - 30, m.y + 4, { c: DIM }); g.restore(); }
-    if (w.apart > 0) { const a = w.apart, A = (n, dx, dy, dz, ox, oy, l, k) => { s.partAt(n, q, dx, dy, dz); const on = s.hot === k; note(q.x, q.y, q.x + ox * (tall ? .5 : 1), q.y + oy * (tall ? .6 : 1), l, a * (s.hot && !on ? .28 : 1), { c: on ? HOT : INK }); }; A('front', -20, -18, 0, -34, 92, 'Front', 'front'); A('lens_L', 4, 16, 0, tall ? 20 : -44, tall ? -100 : -170, tall ? 'Lens' : 'Prescription lens', 'lens'); if (!tall) A('cell_R', -18, 8, 0, -86, -118, 'Switching lens', 'cell'); s.flexAt(-46, 17, q); note(q.x, q.y, q.x - (tall ? 14 : 60), q.y - H * (tall ? .10 : .16), 'Flex board', a * (s.hot && s.hot !== 'flex' ? .28 : 1), { c: s.hot === 'flex' ? HOT : INK }); A('camera_pod_R', 0, -6, 0, -50, 84, 'Eye camera', 'camera'); A('temple_shell_R', 0, 0, -30, -24, 96, 'Temple', 'temple'); }
+    if (w.apart > 0) {
+      const a = w.apart * ((s.since = s.active === s.sinceOf ? (s.since || 0) + dt : (s.sinceOf = s.active, 0)) > .9 || dt === 0 ? 1 : clamp((s.since - .45) / .45)), k = tall ? .55 : 1, A = (n, ox, oy, l, sub, d = [0, 0, 0]) => { s.partAt(n, q, ...d); note(q.x, q.y, q.x + ox * k, q.y + oy * k, l, a, { sub: tall ? '' : sub }); }, B = (x, y, ox, oy, l, sub) => { s.flexAt(x, y, q); note(q.x, q.y, q.x + ox * k, q.y + oy * k, l, a, { sub: tall ? '' : sub }); };
+      if (s.active === 'front') { A('front', -56, 118, 'Front', '140 x 45 x 6.5 mm', [-20, -21, 0]); A('port_window', 40, -150, 'Window of the depth sensor', '', [0, 2, 0]); }
+      if (s.active === 'lens') A('lens_L', -30, -150, 'Prescription lens', 'cut by an optician', [-8, 14, 0]);
+      if (s.active === 'cell') A('cell_L', -30, -150, 'Switching lens', '+1.00 while it has power', [-10, 13, 0]);
+      if (s.active === 'flex') { B(0, 14, 34, -128, 'Depth sensor'); B(-88, 8, -20, 118, 'Main board plug', '50 pins'); B(-12, -4, 26, 120, 'Infrared light'); B(62, 1, 24, 96, 'Camera plug'); }
+      if (s.active === 'camera') { A('camera_R', -70, -130, 'Eye camera', '320 x 240, infrared', [0, 0, 0]); A('camera_pod_R', 60, 120, 'Cover', 'printed'); }
+      if (s.active === 'temple') { A('core_board', -40, -130, 'Main board', '29 x 10.4 mm, 6 layers'); A('cell_pack_R', 46, -118, 'Battery', 'one in each temple'); A('temple_lid_R', -40, 110, 'Lid'); }
+    }
     if (w.flex > 0) { const a = w.flex * clamp(s.now.flat * 3 - 2), F = (x, y, ox, oy, l, sub) => { s.flexAt(x, y, q); note(q.x, q.y, q.x + ox, q.y + oy, l, a, { sub }); }; if (tall) { F(-88, 8, 12, -62, 'Main board'); F(0, 15, 14, -50, 'Depth sensor'); F(62, 1, -12, 58, 'Eye camera'); F(-12, -4, -10, 58, 'Lights'); } else { F(-86, 8, 22, -150, 'Plug for the main board', '50 pins'); F(-67, 14, 34, -78, 'Hinge'); F(-35, 16, 26, 60, 'To the lens'); F(0, 15, 30, -92, 'Depth sensor'); F(-12, -5, -26, 44, 'Infrared light'); F(62, 1, -26, 76, 'Eye camera'); F(98, 6, -26, -96, 'Left battery'); } }
+  }
+  // -- as fine as the graphics card can draw it 60 times a second, and never stuck low after one hiccup
+  const gaps = []; let quick = 1, bad = 0, cap = 9, capAt = 0;
+  function pace(raw) {
+    if (Q.has('film') || raw > 1) return; gaps.push(raw * 1000); if (gaps.length < (raw > .2 ? 6 : 40)) return; const g1 = gaps.sort((a, b) => a - b), mid = g1[g1.length >> 1]; gaps.length = 0; if (++frames < 2) return; quick = Math.min(quick === 1 ? 1e3 : quick, Math.max(6, mid)); const K = stage.clock, gpu = K.n > 10 ? K.ms : 0, top = stage.top; let d = stage.dpr;
+    if (now() - capAt > 25) cap = 9; const late = mid > 21 && mid > quick * 1.5; bad = late ? bad + 1 : 0;
+    if (gpu > 13.5) d *= Math.max(.72, Math.sqrt(11 / gpu)); else if (!gpu && bad > 1) { cap = d * .95; capAt = now(); d *= .84; bad = 0; } else if (gpu && bad > 3) { d *= .9; bad = 0; } else if (gpu ? gpu < 7.5 : !late && quick < 18) d *= 1.12;
+    d = clamp(d, .75, Math.min(top, cap)); if (Math.abs(d / stage.dpr - 1) > .04) { stage.dpr = d; K.n = 0; } root.dataset.scale = `${stage.dpr.toFixed(2)} ${gpu.toFixed(1)} ms`;
+    slow = mid > 200 ? slow + 2 : mid > 75 && d <= .76 ? slow + 1 : 0; if (slow > 3) { g.clearRect(0, 0, W, H); stage.r.dispose(); stage = null; still(); }
   }
   // -- one frame
   const shots = scenes.map(s => s.dataset.shot); let lastShot = '', booted = false;
   function frame() {
     if (!stage) return; requestAnimationFrame(frame); if (document.hidden) { last = now(); return; } const n = now(), raw = n - last, dt = Math.min(.05, raw); last = n; const t = Q.has('t') ? 3 : n - t0; const goal = place(); smooth.i = smooth.first || Q.has('t') ? goal : smooth.i + (goal - smooth.i) * (1 - Math.exp(-dt * 7.5)); smooth.first = false;
     const end = scenes[scenes.length - 1].getBoundingClientRect().bottom; if (end < 0) { if (root.dataset.off !== '1') { g.clearRect(0, 0, W, H); root.dataset.off = '1'; } return; } root.dataset.off = '';
-    const i = Math.min(shots.length - 1, Math.floor(smooth.i + 1e-4)), f = clamp(smooth.i - i), a = shots[i], b = shots[Math.min(i + 1, shots.length - 1)]; const here = f > .5 ? b : a; if (here !== lastShot) { lastShot = here; auto.t = 0; if (here === 'wear') target.look = 'near'; if (here !== 'apart') setHot(null); }
+    const i = Math.min(shots.length - 1, Math.floor(smooth.i + 1e-4)), f = clamp(smooth.i - i), a = shots[i], b = shots[Math.min(i + 1, shots.length - 1)]; const here = f > .5 ? b : a; if (here !== lastShot) { lastShot = here; auto.t = 0; if (here === 'wear') target.look = 'near'; if (here !== 'apart') setHot(null); else { stop = 0; hold(1.6); } }
     const dark = a === 'dark' && f < .01; if (dark && stage.wasDark) { g.clearRect(0, 0, W, H); return; } stage.wasDark = dark;
     stage.px = mix(stage.px || 0, P.seen && !touch ? P.x : 0, 1 - Math.exp(-dt * 3)); stage.py = mix(stage.py || 0, P.seen && !touch ? P.y : 0, 1 - Math.exp(-dt * 3)); stage.size(); stage.shot(a, b, f); look(here, t, dt);
-    if (here === 'apart' && now() > tour && !plist.matches(':hover') && !plist.matches(':focus-within') && touch) { const B = $$('#part-list button'); setHot(B[(stop++) % B.length].dataset.part); tour = now() + 1.8; }
+    if (here === 'apart') { if (f > .12 && b !== 'apart') { if (stage.active) setHot(null); } else if (now() > tour && !Q.has('t') && !grip && !plist.matches(':hover')) { setHot(PARTS[stop++ % PARTS.length].dataset.part); hold(4.6); } } stage.turn(dt);
     stage.step(dt, t); const w = {}; for (const k of new Set(shots)) w[k] = 0; const e = stage.mixT; w[a] = clamp(1 - e * 3.2); if (b !== a) w[b] = Math.max(w[b], clamp((e - .72) / .28)); if (H !== hud.clientHeight) marks(w, t, 0); marks(w, t, dt);
     if (here === 'wear') { const on = stage.gaze.near; nf.classList.toggle('at-near', on); nf.classList.toggle('at-far', !on); looks.forEach(x => x.setAttribute('aria-pressed', String((x.dataset.look === 'near') === (target.look === 'near')))); }
     if (idle() < 1 && t > 3) $('#hint').classList.add('is-done');
     if (!booted) { booted = true; t0 = now(); root.classList.add('live'); }
     // keep it smooth: draw fewer points when frames take long, more when there is room; give up on machines that cannot do it
-    if (!Q.has('film') && ++frames > 4) { sum += raw; if (++many === (sum / many > .2 ? 5 : 20)) { const ms = sum / many, top = Math.min(devicePixelRatio, stage.maxDpr); sum = many = 0;
-      if (ms > .021 && stage.dpr > .7) stage.dpr = Math.max(.7, stage.dpr * clamp(Math.sqrt(.0165 / ms), .6, .92)); else if (ms < .0125 && stage.dpr < top) stage.dpr = Math.min(top, stage.dpr * 1.07);
-      slow = ms > .2 ? slow + 2 : ms > .075 && stage.dpr <= .7 ? slow + 1 : 0; if (slow > 3) { g.clearRect(0, 0, W, H); stage.r.dispose(); stage = null; still(); } } }
+    pace(raw);
   }
   frame();
 }

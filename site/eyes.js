@@ -119,7 +119,7 @@ function lashes() {
   const A = [], B = [], C = []; let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const put = (n, top) => { for (let i = 0; i < n; i++) {
     let f = (i + .5 + (rnd() - .5) * .9) / n; const u = top ? N(.16, Math.PI - .34, f) : -N(.30, Math.PI - .55, f), k = Math.sin(Math.abs(u)), j = (rnd() - .5) * .018;
-    const pt = o => { const [az, el] = margin(u, o); const r = 11.95 + .55 * Math.pow(1 - k, 3) + 1.02; return ball(az, el + (top ? .012 : -.012) + j * 0, r); };
+    const pt = o => { const [az, el] = margin(u, o); const r = 11.95 + .55 * Math.pow(1 - k, 3) + 1.38; return ball(az * 1.02, el + (top ? .046 : -.048) * k, r); };
     A.push(...pt(1)); B.push(...pt(0)); const cl = Math.floor(f * n / 4), lean = (Math.cos(u) * (top ? .78 : .60)) + (rnd() - .5) * .30 + (Math.abs(f * n - (cl * 4 + 2)) > .1 ? -(f * n - (cl * 4 + 2)) * .055 : 0) + Math.sin(cl * 12.9) * .12;
     C.push((top ? N(4.6, 8.2, Math.pow(k, .8)) * N(.74, 1.16, Math.cos(u) * .5 + .5) : N(2.0, 3.6, k)) * N(.62, 1.08, Math.pow(rnd(), .7)), lean, top ? N(.85, 1.25, rnd()) : -N(.55, .95, rnd()), top ? 1 : 0);
   } };
@@ -131,7 +131,7 @@ function lashMaterial(shared) {
     uniforms: { ...shared, open: { value: 1 }, side: { value: 1 } }, side: T.DoubleSide,
     vertexShader: SLIDE + /* glsl */`
       attribute vec3 a, b; attribute vec4 c; varying vec3 vP, vT; varying float vt;
-      vec3 at(vec3 o, vec3 n, vec3 e, vec3 up, float t) { float top = c.w; vec3 d = normalize(n * mix(.62, 1., top) + e * c.y + up * mix(-.62, -.22, top)); return o + c.x * (d * (t - .22 * t * t) + up * c.z * mix(.10, .52, top) * t * t); }
+      vec3 at(vec3 o, vec3 n, vec3 e, vec3 up, float t) { float top = c.w; vec3 d = normalize(n * mix(.62, 1., top) + e * c.y + up * mix(-.62, -.22, top)); return o + c.x * (d * (t - .22 * t * t) + up * c.z * mix(.26, .52, top) * t * t); }
       void main() {
         vec3 o = slide(a, b, open), n = normalize(o), e = normalize(cross(vec3(0., 1., 0.), n)), up = cross(n, e); float t = position.y;
         vec3 p = at(o, n, e, up, t), q = at(o, n, e, up, t + .04); p.x *= side; q.x *= side;
