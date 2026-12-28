@@ -1,6 +1,6 @@
 (export (version "E")
   (design
-    (source "/home/claude/near_far/hardware/dock/dock.kicad_sch")
+    (source "hardware/dock/dock.kicad_sch")
     (date "Sun Dec 27 01:57:07 2026")
     (tool "Eeschema 7.0.11+dfsg-1build4")
     (sheet (number "1") (name "/") (tstamps "/")

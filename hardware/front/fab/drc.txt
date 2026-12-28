@@ -1,4 +1,4 @@
-** Drc report for /home/claude/near_far/hardware/front/front.kicad_pcb **
+** Drc report for hardware/front/front.kicad_pcb **
 ** Created on 2026-12-27 07:36:35 **
 
 ** Found 0 DRC violations **

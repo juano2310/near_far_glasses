@@ -1,4 +1,4 @@
-** Drc report for /home/claude/near_far/hardware/dock/dock.kicad_pcb **
+** Drc report for hardware/dock/dock.kicad_pcb **
 ** Created on 2026-12-27 01:57:09 **
 
 ** Found 0 DRC violations **
