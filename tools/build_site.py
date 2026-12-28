@@ -9,7 +9,8 @@ a = a.parse_args(); O = pathlib.Path(a.out); url = a.site_url.rstrip('/')+'/'
 if O.exists(): shutil.rmtree(O)
 O.mkdir(parents=True); (O / 'files').mkdir(); (O / '.nojekyll').touch()
 for d in ('fonts', 'img', 'data', 'vendor'): shutil.copytree(R / 'site' / d, O / d)
-for f in ('rd.css', 'site.css', 'viewer.js', 'viewer-b.js', 'chart.js', 'favicon.svg'): shutil.copy(R / 'site' / f, O / f)
+for f in ('tokens.css', 'rd.css', 'page.css', 'page.js', 'stage.js', 'eyes.js', 'site.css', 'viewer.js', 'chart.js', 'favicon.svg', 'live/worker.js', 'live/live.wasm'): (O / f).parent.mkdir(exist_ok=True); shutil.copy(R / 'site' / f, O / f)
+(O / 'vendor/three.entry.js').unlink()                                 # only for building vendor/three.js
 for f in ('index.html', 'rev-a.html', '404.html'): (O / f).write_text((R / 'site' / f).read_text(encoding='utf-8').replace('%SITE_URL%', url).replace('%REPO%', a.repo), encoding='utf-8')
 def pack(name, folder, pairs):
     with zipfile.ZipFile(O / 'files' / name, 'w', zipfile.ZIP_DEFLATED) as z:
@@ -31,5 +32,8 @@ for p in O.glob('*.html'):
         f, _, h = u.partition('#')
         if f in ('', './') and h and h not in ids and p.name == 'index.html': bad.append((p.name, u))
         if f and '%' not in f and not (O / f).exists(): bad.append((p.name, u))
+for p in O.glob('*.js'):                                               # and every file a script asks for must be there
+    for u in re.findall(r"'((?:\./|img/|data/|vendor/|live/)[\w./-]+\.\w+)'", p.read_text(encoding='utf-8')):
+        if not (O / u).exists(): bad.append((p.name, u))
 if bad: print('Broken addresses:', *bad, sep='\n  '); sys.exit(1)
 print('Built', O, f'{sum(f.stat().st_size for f in O.rglob("*") if f.is_file())/1e6:.1f} MB')

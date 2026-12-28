@@ -2,9 +2,9 @@
 
 Glasses that focus where you look.
 
-**https://juano2310.github.io/near_far_glasses/** shows the frame in 3D: turn it, take it apart, and move the distance to see when the lens switches.
+**https://juano2310.github.io/near_far_glasses/** shows how it works: two eyes that follow your pointer, the firmware's own eye tracker running in the browser, and the glasses coming apart down to the flex board.
 
-![Near Far](docs/img/rev_b/hero_black.png)
+![Near Far](site/img/og.jpg)
 
 Two small infrared cameras watch the eyes and a depth sensor on the bridge measures what is in front. When you look at something near, a liquid crystal lens switches on and adds +1.00. When you look up, it switches off. The distance prescription is an ordinary lens in front of it, so no power means far. By [Risso Design](https://rissodesign.com). The name is a placeholder.
 
@@ -67,7 +67,7 @@ The frame is drawn for a pupil distance of 59 mm. Another face means changing th
 
 ## Web site
 
-Every push to `main` that touches the site or its files publishes it through GitHub Actions (`.github/workflows/pages.yml`). One-time setup: Settings > Pages > Source: GitHub Actions. To build it here: `python3 tools/build_site.py`, the result is `_site/`.
+Every push to `main` that touches the site or its files publishes it through GitHub Actions (`.github/workflows/pages.yml`). One-time setup: Settings > Pages > Source: GitHub Actions. To build it here: `python3 tools/build_site.py`, the result is `_site/`. How the page works: [`site/README.md`](site/README.md).
 
 ## The first design
 

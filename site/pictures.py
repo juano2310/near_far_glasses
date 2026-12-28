@@ -1,14 +1,9 @@
 #!/usr/bin/env python3
-"""Pictures of the web page from the project's own renders. Run after hardware/cad/revb/render_all.sh, hardware/front_revb/gen/make_fab.sh or
-`make -C sim picture`."""
+"""The page's still picture of the simulated eyes, from the simulator. Run after `make -C sim picture`. The pictures of the glasses come from
+the page's own 3D shot: site/tools/stills.py."""
 import pathlib
 from PIL import Image, ImageDraw
-R = pathlib.Path(__file__).resolve().parent.parent; I = R / 'site/img'; cad = R / 'hardware/cad/revb/renders'
-for n in ('hero_black', 'worn_black', 'exploded_bone', 'rear_bone'):
-    Image.open(cad / (n + '.png')).convert('RGB').save(I / f'revb_{n}.webp', quality=93, method=6)
-im = Image.open(R / 'hardware/front_revb/preview/near-far-flex-board.png').convert('RGB')
-im.resize((2000, round(im.height*2000/im.width)), Image.LANCZOS).save(I / 'revb_flex.webp', quality=92, method=6)
-h = Image.open(cad / 'hero_black.png').convert('RGB'); w = 1200; h = h.resize((w, round(h.height*w/h.width)), Image.LANCZOS); y = h.height-630; h.crop((0, y, w, y+630)).save(I / 'og.jpg', quality=90)
+R = pathlib.Path(__file__).resolve().parent.parent; I = R / 'site/img'
 eyes = R / 'sim/build/eyes.txt'
 if eyes.exists():
     im = Image.new('RGB', (980, 360), (10, 10, 9)); x = 0
